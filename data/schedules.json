@@ -1,0 +1,173 @@
+[
+ {
+  "id": "H",
+  "title": "Schedule H: prescription drugs",
+  "summary": "Sold by retail only on a prescription from a Registered Medical Practitioner.",
+  "rules": [
+   {
+    "rule": "65(9)(a)",
+    "says": "Not sold by retail except on, and in accordance with, the prescription of a Registered Medical Practitioner.",
+    "page": 75
+   },
+   {
+    "rule": "65(3)(1)",
+    "says": "Supply on a prescription is recorded in a prescription register, or in a serially numbered cash or credit memo book when the drug is supplied in its original container.",
+    "page": 71
+   },
+   {
+    "rule": "65(11)",
+    "says": "A prescription is not dispensed more than once unless the prescriber has written that it may be.",
+    "page": 76
+   },
+   {
+    "rule": "65(11-A)",
+    "says": "The person dispensing may not supply any other preparation in its place.",
+    "page": 76
+   }
+  ],
+  "label": {
+   "rule": "97(1)(b)",
+   "symbol": "Rx",
+   "symbol_colour": null,
+   "text": "SCHEDULE H PRESCRIPTION DRUG - CAUTION. Not to be sold by retail without the prescription of a Registered Medical Practitioner.",
+   "ndps_note": "If the drug also comes under the NDPS Act, 1985, the symbol is NRx in red and the text is a WARNING (rule 97(1)(c))."
+  },
+  "notes": [
+   {
+    "note": 1,
+    "text": "Preparations exempted under proviso to para 2 of Note to Schedule X shall also be covered by this Schedule.",
+    "from": null,
+    "by": null,
+    "page": 407
+   },
+   {
+    "note": 2,
+    "text": "The salts, esters, derivatives and preparations containing the above substances excluding those intended for topical or external use (except ophthalmic and ear / nose preparations containing antibiotics and/or steroids) are also covered by this Schedule.",
+    "from": null,
+    "by": null,
+    "page": 407
+   },
+   {
+    "note": 3,
+    "text": "The inclusion of a substance in this Schedule does not imply or convey that the substance is exempted from the provisions of Rule 122A/122B.",
+    "from": null,
+    "by": null,
+    "page": 407
+   },
+   {
+    "note": 4,
+    "text": "The salts, esters, derivatives and preparations containing steroids or Hydroquinone for topical or external use shall also be covered under this Schedule.",
+    "from": "2018-11-01",
+    "by": "G.S.R. 408(E); the words \"or Hydroquinone\" from 2019-04-01 by G.S.R. 186(E)",
+    "page": null
+   },
+   {
+    "note": 5,
+    "text": "Rules 65 and 97 were voluntary for serials 538 to 551 until 31 March 2019 and are mandatory after that.",
+    "from": "2019-02-26",
+    "by": "G.S.R. 153(E), shortened by us",
+    "page": null
+   },
+   {
+    "note": 6,
+    "text": "Class of drugs mentioned at serial number 15 of Schedule K shall not be covered under this Schedule.",
+    "from": "2026-02-16",
+    "by": "G.S.R. 135(E)",
+    "page": null
+   }
+  ]
+ },
+ {
+  "id": "H1",
+  "title": "Schedule H1: prescription drugs with a separate register",
+  "summary": "Sold by retail only on a prescription, and every supply is written in a separate register kept for three years.",
+  "rules": [
+   {
+    "rule": "65(9)(a)",
+    "says": "Not sold by retail except on, and in accordance with, the prescription of a Registered Medical Practitioner.",
+    "page": 75
+   },
+   {
+    "rule": "65(3)(1)(h)",
+    "says": "Every supply is recorded in a separate register with the prescriber's name and address, the patient's name, the drug and the quantity. The record is kept for three years and is open for inspection.",
+    "page": 72
+   },
+   {
+    "rule": "65(11)",
+    "says": "A prescription is not dispensed more than once unless the prescriber has written that it may be.",
+    "page": 76
+   },
+   {
+    "rule": "65(11-A)",
+    "says": "The person dispensing may not supply any other preparation in its place.",
+    "page": 76
+   }
+  ],
+  "label": {
+   "rule": "97(1)(e)",
+   "symbol": "Rx",
+   "symbol_colour": "red",
+   "text": "SCHEDULE H1 PRESCRIPTION DRUG - CAUTION. It is dangerous to take this preparation except in accordance with the medical advice. Not to be sold by retail without the prescription of a Registered Medical Practitioner.",
+   "ndps_note": "If the drug also comes under the NDPS Act, 1985, the symbol is NRx in red (rule 97(1)(f))."
+  },
+  "notes": [
+   {
+    "note": 1,
+    "text": "Preparations containing the above drug substances and their salts excluding those intended for topical or external use (except ophthalmic and ear or nose preparations) containing above substances are also covered by this Schedule.",
+    "from": "2014-03-01",
+    "by": "G.S.R. 588(E)",
+    "page": 407
+   }
+  ]
+ },
+ {
+  "id": "X",
+  "title": "Schedule X: duplicate prescription and locked storage",
+  "summary": "Sold by retail only on a prescription in duplicate. The seller keeps one copy for two years and stores the drug under lock and key or in a restricted part of the premises.",
+  "rules": [
+   {
+    "rule": "65(9)(a)",
+    "says": "Not sold by retail except on the prescription of a Registered Medical Practitioner. The prescription is in duplicate and the licensee keeps one copy for two years.",
+    "page": 75
+   },
+   {
+    "rule": "65(11)",
+    "says": "A prescription is not dispensed more than once unless the prescriber has written that it may be.",
+    "page": 76
+   },
+   {
+    "rule": "65(11-A)",
+    "says": "The person dispensing may not supply any other preparation in its place.",
+    "page": 76
+   },
+   {
+    "rule": "65(12)",
+    "says": "Stored under lock and key in a cupboard or drawer kept only for these substances, or in a separate part of the premises that only responsible persons can enter.",
+    "page": 76
+   }
+  ],
+  "label": {
+   "rule": "97(1)(d)",
+   "symbol": "XRx",
+   "symbol_colour": "red",
+   "text": "SCHEDULE X PRESCRIPTION DRUG - WARNING. To be sold by retail on the prescription of a Registered Medical Practitioner only.",
+   "ndps_note": null
+  },
+  "notes": [
+   {
+    "note": 1,
+    "text": "Any stereoisomeric form of the substance specified in this Schedule, any salt of the substance and preparation containing such substances are also covered by this Schedule.",
+    "from": null,
+    "by": null,
+    "page": 583
+   },
+   {
+    "note": 2,
+    "text": "Preparations containing the above substances are also covered by this Schedule. Provided, however, preparations containing Meprobamate in combination with other drugs may be exempted by the Licensing Authority specified in clause (b) of rule 21, from the provisions of this Schedule, if satisfactory evidence is adduced that these preparations are not liable to be misused.",
+    "from": null,
+    "by": null,
+    "page": 583
+   }
+  ]
+ }
+]

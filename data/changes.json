@@ -1,0 +1,644 @@
+[
+ {
+  "id": "gsr-588e-2013",
+  "number": "G.S.R. 588(E)",
+  "date": "2013-08-30",
+  "status": "in_force",
+  "in_force_from": "2014-03-01",
+  "in_force_note": "The notification says \"after six months of their publication\"; 1 March 2014 is our reading.",
+  "summary": "Created Schedule H1 with 46 drugs and removed 26 of them from Schedule H.",
+  "schedules": [
+   "H",
+   "H1"
+  ],
+  "adds": [
+   {
+    "id": "h1-1",
+    "name": "Alprazolam"
+   },
+   {
+    "id": "h1-2",
+    "name": "Balofloxacin"
+   },
+   {
+    "id": "h1-3",
+    "name": "Buprenorphine"
+   },
+   {
+    "id": "h1-4",
+    "name": "Capreomycin"
+   },
+   {
+    "id": "h1-5",
+    "name": "Cefdinir"
+   },
+   {
+    "id": "h1-6",
+    "name": "Cefditoren"
+   },
+   {
+    "id": "h1-7",
+    "name": "Cefepime"
+   },
+   {
+    "id": "h1-8",
+    "name": "Cefetamet"
+   },
+   {
+    "id": "h1-9",
+    "name": "Cefixime"
+   },
+   {
+    "id": "h1-10",
+    "name": "Cefoperazone"
+   },
+   {
+    "id": "h1-11",
+    "name": "Cefotaxime"
+   },
+   {
+    "id": "h1-12",
+    "name": "Cefpirome"
+   },
+   {
+    "id": "h1-13",
+    "name": "Cefpodoxime"
+   },
+   {
+    "id": "h1-14",
+    "name": "Ceftazidime"
+   },
+   {
+    "id": "h1-15",
+    "name": "Ceftibuten"
+   },
+   {
+    "id": "h1-16",
+    "name": "Ceftizoxime"
+   },
+   {
+    "id": "h1-17",
+    "name": "Ceftriaxone"
+   },
+   {
+    "id": "h1-18",
+    "name": "Chlordiazepoxide"
+   },
+   {
+    "id": "h1-19",
+    "name": "Clofazimine"
+   },
+   {
+    "id": "h1-20",
+    "name": "Codeine"
+   },
+   {
+    "id": "h1-21",
+    "name": "Cycloserine"
+   },
+   {
+    "id": "h1-22",
+    "name": "Diazepam"
+   },
+   {
+    "id": "h1-23",
+    "name": "Diphenoxylate"
+   },
+   {
+    "id": "h1-24",
+    "name": "Doripenem"
+   },
+   {
+    "id": "h1-25",
+    "name": "Ertapenem"
+   },
+   {
+    "id": "h1-26",
+    "name": "Ethambutol Hydrochloride"
+   },
+   {
+    "id": "h1-27",
+    "name": "Ethionamide"
+   },
+   {
+    "id": "h1-28",
+    "name": "Feropenem"
+   },
+   {
+    "id": "h1-29",
+    "name": "Gemifloxacin"
+   },
+   {
+    "id": "h1-30",
+    "name": "Imipenem"
+   },
+   {
+    "id": "h1-31",
+    "name": "Isoniazid"
+   },
+   {
+    "id": "h1-32",
+    "name": "Levofloxacin"
+   },
+   {
+    "id": "h1-33",
+    "name": "Meropenem"
+   },
+   {
+    "id": "h1-34",
+    "name": "Midazolam"
+   },
+   {
+    "id": "h1-35",
+    "name": "Moxifloxacin"
+   },
+   {
+    "id": "h1-36",
+    "name": "Nitrazepam"
+   },
+   {
+    "id": "h1-37",
+    "name": "Pentazocine"
+   },
+   {
+    "id": "h1-38",
+    "name": "Prulifloxacin"
+   },
+   {
+    "id": "h1-39",
+    "name": "Pyrazinamide"
+   },
+   {
+    "id": "h1-40",
+    "name": "Rifabutin"
+   },
+   {
+    "id": "h1-41",
+    "name": "Rifampicin"
+   },
+   {
+    "id": "h1-42",
+    "name": "Sodium Para-aminosalicylate"
+   },
+   {
+    "id": "h1-43",
+    "name": "Sparfloxacin"
+   },
+   {
+    "id": "h1-44",
+    "name": "Thiacetazone"
+   },
+   {
+    "id": "h1-45",
+    "name": "Tramadol"
+   },
+   {
+    "id": "h1-46",
+    "name": "Zolpidem"
+   }
+  ],
+  "removes": [
+   {
+    "id": "h-15",
+    "name": "Alprazolam"
+   },
+   {
+    "id": "h-92",
+    "name": "Cefdinir"
+   },
+   {
+    "id": "h-93",
+    "name": "Cefepime hydrochloride"
+   },
+   {
+    "id": "h-94",
+    "name": "Cefetamet pivoxil"
+   },
+   {
+    "id": "h-95",
+    "name": "Cefpirome"
+   },
+   {
+    "id": "h-96",
+    "name": "Cefpodoximepoxetil"
+   },
+   {
+    "id": "h-97",
+    "name": "Ceftazidime pentahydrate"
+   },
+   {
+    "id": "h-98",
+    "name": "Ceftizoxime sodium"
+   },
+   {
+    "id": "h-105",
+    "name": "Chlordiazepoxide"
+   },
+   {
+    "id": "h-123",
+    "name": "Clofazimine"
+   },
+   {
+    "id": "h-132",
+    "name": "Codeine"
+   },
+   {
+    "id": "h-147",
+    "name": "Diazepam"
+   },
+   {
+    "id": "h-156",
+    "name": "Diphenoxylate, its salts"
+   },
+   {
+    "id": "h-184",
+    "name": "Ethambutol hydrochloride"
+   },
+   {
+    "id": "h-187",
+    "name": "Ethionamide"
+   },
+   {
+    "id": "h-287",
+    "name": "Levofloxacin"
+   },
+   {
+    "id": "h-311",
+    "name": "Meropenam"
+   },
+   {
+    "id": "h-324",
+    "name": "Midazolam"
+   },
+   {
+    "id": "h-339",
+    "name": "Moxifloxacin"
+   },
+   {
+    "id": "h-360",
+    "name": "Nitrazepam"
+   },
+   {
+    "id": "h-392",
+    "name": "Pentazocine"
+   },
+   {
+    "id": "h-418",
+    "name": "Pyrazinamide"
+   },
+   {
+    "id": "h-466",
+    "name": "Sparfloxacin"
+   },
+   {
+    "id": "h-493",
+    "name": "Thiacetazone"
+   },
+   {
+    "id": "h-507",
+    "name": "Tramadolhydrochloride"
+   },
+   {
+    "id": "h-534",
+    "name": "Zolpidem"
+   }
+  ],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTM0NA=="
+ },
+ {
+  "id": "gsr-303e-2017",
+  "number": "G.S.R. 303(E)",
+  "date": "2017-03-30",
+  "status": "in_force",
+  "in_force_from": "2017-03-30",
+  "summary": "Added Etizolam to Schedule H (serial 537).",
+  "schedules": [
+   "H"
+  ],
+  "in_force_note": null,
+  "adds": [
+   {
+    "id": "h-537",
+    "name": "Etizolam"
+   }
+  ],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=OTg2"
+ },
+ {
+  "id": "gsr-277e-2018",
+  "number": "G.S.R. 277(E)",
+  "date": "2018-03-23",
+  "status": "in_force",
+  "in_force_from": "2018-03-23",
+  "in_force_note": "Prescription and label rules were voluntary for these 14 entries until 31 March 2019, by G.S.R. 153(E).",
+  "summary": "Added 14 steroids to Schedule H (serials 538 to 551).",
+  "schedules": [
+   "H"
+  ],
+  "adds": [
+   {
+    "id": "h-538",
+    "name": "Alclometasone"
+   },
+   {
+    "id": "h-539",
+    "name": "Beclomethasone"
+   },
+   {
+    "id": "h-540",
+    "name": "Betamethasone"
+   },
+   {
+    "id": "h-541",
+    "name": "Desonide"
+   },
+   {
+    "id": "h-542",
+    "name": "Desoximetasone"
+   },
+   {
+    "id": "h-543",
+    "name": "Dexamethasone"
+   },
+   {
+    "id": "h-544",
+    "name": "Diflorasone diacetate"
+   },
+   {
+    "id": "h-545",
+    "name": "Fluocinonide"
+   },
+   {
+    "id": "h-546",
+    "name": "Fluocinolone acetonide"
+   },
+   {
+    "id": "h-547",
+    "name": "Halobetasol propionate"
+   },
+   {
+    "id": "h-548",
+    "name": "Halometasone"
+   },
+   {
+    "id": "h-549",
+    "name": "Methylprednisone"
+   },
+   {
+    "id": "h-550",
+    "name": "Prednicarbate"
+   },
+   {
+    "id": "h-551",
+    "name": "Triamcinolone acetonide"
+   }
+  ],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=OTQ5"
+ },
+ {
+  "id": "gsr-408e-2018",
+  "number": "G.S.R. 408(E)",
+  "date": "2018-04-26",
+  "status": "in_force",
+  "in_force_from": "2018-11-01",
+  "in_force_note": "The new label wording was voluntary until 31 March 2019, by G.S.R. 231(E).",
+  "summary": "Added Note 4 to Schedule H, so steroids for topical or external use are covered, and replaced the label wording for Schedules H, H1 and X in rule 97.",
+  "schedules": [
+   "H",
+   "H1",
+   "X"
+  ],
+  "adds": [],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=OTE4"
+ },
+ {
+  "id": "gsr-795e-2018",
+  "number": "G.S.R. 795(E)",
+  "date": "2018-08-21",
+  "status": "in_force",
+  "in_force_from": "2018-09-01",
+  "summary": "Moved Oxytocin from Schedule H (serial 382) to Schedule H1 (serial 47).",
+  "schedules": [
+   "H",
+   "H1"
+  ],
+  "in_force_note": null,
+  "adds": [
+   {
+    "id": "h1-47",
+    "name": "Oxytocin"
+   }
+  ],
+  "removes": [
+   {
+    "id": "h-382",
+    "name": "Oxytocin"
+   }
+  ],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTkyNQ=="
+ },
+ {
+  "id": "gsr-153e-2019",
+  "number": "G.S.R. 153(E)",
+  "date": "2019-02-26",
+  "status": "in_force",
+  "in_force_from": "2019-02-26",
+  "summary": "Added Note 5 to Schedule H: rules 65 and 97 were voluntary for serials 538 to 551 until 31 March 2019 and mandatory after that.",
+  "schedules": [
+   "H"
+  ],
+  "in_force_note": null,
+  "adds": [],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NDExOA=="
+ },
+ {
+  "id": "gsr-186e-2019",
+  "number": "G.S.R. 186(E)",
+  "date": "2019-03-06",
+  "status": "in_force",
+  "in_force_from": "2019-04-01",
+  "summary": "Extended Note 4 of Schedule H to hydroquinone for topical or external use.",
+  "schedules": [
+   "H"
+  ],
+  "in_force_note": null,
+  "adds": [],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NDE0NQ=="
+ },
+ {
+  "id": "gsr-231e-2019",
+  "number": "G.S.R. 231(E)",
+  "date": "2019-03-20",
+  "status": "in_force",
+  "in_force_from": "2019-03-20",
+  "summary": "Made the label wording of G.S.R. 408(E) voluntary until 31 March 2019 and mandatory after that.",
+  "schedules": [
+   "H",
+   "H1",
+   "X"
+  ],
+  "in_force_note": null,
+  "adds": [],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NDI1OA=="
+ },
+ {
+  "id": "gsr-258e-2021",
+  "number": "G.S.R. 258(E)",
+  "date": "2021-04-07",
+  "status": "in_force",
+  "in_force_from": "2021-11-01",
+  "summary": "Added Tapentadol to Schedule H1 (serial 48).",
+  "schedules": [
+   "H1"
+  ],
+  "in_force_note": null,
+  "adds": [
+   {
+    "id": "h1-48",
+    "name": "Tapentadol"
+   }
+  ],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NzE0MA=="
+ },
+ {
+  "id": "gsr-357e-2022",
+  "number": "G.S.R. 357(E)",
+  "date": "2022-05-18",
+  "status": "in_force",
+  "in_force_from": "2022-11-01",
+  "summary": "Added Acitretin to Schedule H (serial 552).",
+  "schedules": [
+   "H"
+  ],
+  "in_force_note": null,
+  "adds": [
+   {
+    "id": "h-552",
+    "name": "Acitretin"
+   }
+  ],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=ODQ1OA=="
+ },
+ {
+  "id": "gsr-95e-2024",
+  "number": "G.S.R. 95(E)",
+  "date": "2024-02-05",
+  "status": "in_force",
+  "in_force_from": "2024-02-05",
+  "summary": "Added Oseltamivir and Zanamivir to Schedule H1 (serials 49 and 50).",
+  "schedules": [
+   "H1"
+  ],
+  "in_force_note": null,
+  "adds": [
+   {
+    "id": "h1-49",
+    "name": "Oseltamivir"
+   },
+   {
+    "id": "h1-50",
+    "name": "Zanamivir"
+   }
+  ],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTA5MDQ="
+ },
+ {
+  "id": "gsr-135e-2026",
+  "number": "G.S.R. 135(E)",
+  "date": "2026-02-16",
+  "status": "in_force",
+  "in_force_from": "2026-02-16",
+  "summary": "Added Note 6 to Schedule H: the oral contraceptive tablets listed at serial 15 of Schedule K are not covered by Schedule H.",
+  "schedules": [
+   "H"
+  ],
+  "in_force_note": null,
+  "adds": [],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTM4Nzc="
+ },
+ {
+  "id": "gsr-377e-2026",
+  "number": "G.S.R. 377(E)",
+  "date": "2026-05-13",
+  "status": "in_force",
+  "in_force_from": "2026-11-17",
+  "in_force_note": "The notification says after 180 days from publication. The Gazette issue is dated 20 May 2026; 17 November 2026 is our count.",
+  "summary": "Added Pregabalin to Schedule H1 (serial 51).",
+  "schedules": [
+   "H1"
+  ],
+  "adds": [
+   {
+    "id": "h1-51",
+    "name": "Pregabalin"
+   }
+  ],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTQyMDU="
+ },
+ {
+  "id": "gsr-607e-2026",
+  "number": "G.S.R. 607(E)",
+  "date": "2026-07-08",
+  "status": "in_force",
+  "in_force_from": "2027-01-10",
+  "in_force_note": "The notification says after 6 months of publication. The Gazette issue is dated 9 July 2026; 10 January 2027 is our count.",
+  "summary": "Adds oral formulations with more than 12% alcohol v/v, in packs over 30 ml, to Schedule H1 (serial 52).",
+  "schedules": [
+   "H1"
+  ],
+  "adds": [
+   {
+    "id": "h1-52",
+    "name": "All oral formulations containing more than 12% alcohol v/v (Ethyl Alcohol) packed and sold in packings or bottles of more than 30 milliliters"
+   }
+  ],
+  "removes": [],
+  "proposes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTQ0NTc="
+ },
+ {
+  "id": "gsr-745e-2026",
+  "number": "G.S.R. 745(E)",
+  "date": "2026-08-19",
+  "status": "draft",
+  "in_force_from": null,
+  "in_force_note": "A draft only. It changes nothing until a final notification is published.",
+  "summary": "Proposes to add Flupentixol, Zopiclone, Gabapentin and Carisoprodol to Schedule H1.",
+  "schedules": [
+   "H1"
+  ],
+  "proposes": [
+   "Flupentixol",
+   "Zopiclone",
+   "Gabapentin",
+   "Carisoprodol"
+  ],
+  "adds": [],
+  "removes": [],
+  "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTQ2NTc="
+ }
+]

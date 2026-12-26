@@ -1,0 +1,141 @@
+{
+ "name": "India Medicine Schedules API",
+ "attribution": "Central Drugs Standard Control Organisation (CDSCO), Ministry of Health and Family Welfare, Government of India: Drugs Rules, 1945 and Gazette notifications",
+ "source": "Drugs Rules, 1945 (CDSCO copy to 31/12/2016) and later Gazette notifications on cdsco.gov.in",
+ "source_url": "https://cdsco.gov.in/opencms/opencms/en/Notifications/Gazette-Notifications/",
+ "license": "Gazette matter, reproducible under section 52(1)(q) of the Copyright Act, 1957",
+ "latest_fetched_at": "2026-12-26T16:00:00.000Z",
+ "checked_on": "2026-12-26",
+ "completeness": "Probably complete, not certified. We searched the text of the CDSCO Gazette list from January 2017 to 26/12/2026; eight scanned or non-text files and one missing file in that list could not be searched.",
+ "disclaimer": "Information only, not legal or medical advice. A name that is not found here may still need a prescription. Check the current Rules before you act.",
+ "counts": {
+  "entries": 622,
+  "named_entries": 617,
+  "schedule_h_serials": 552,
+  "schedule_h1_serials": 52,
+  "schedule_x_names": 16,
+  "notifications": 15
+ },
+ "sources": [
+  {
+   "file": "DrugsRules_consolidated_upto_2016-12-31_cdsco.pdf",
+   "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf",
+   "date": "2016-12-31",
+   "sha256": "62bc0d8fd5f9d0c6be90b2fb86f67f8ed5280ac719a038fbf9f26fc8aa5036bf"
+  },
+  {
+   "file": "GSR1357E_2017-11-01_ScheduleH.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=OTY2",
+   "date": "2017-11-01",
+   "sha256": "a7fc39cbea2cfe8dba1de9e3f0c5ea40901ea40f12014fdf44c7a4d3eb1251ad"
+  },
+  {
+   "file": "GSR135E_2026-02-16_ScheduleH_footnote.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTM4Nzc=",
+   "date": "2026-02-16",
+   "sha256": "726c01b3289647488becb56fe2d9d6b151e07b2aa061d98ceec38c903d8bef39"
+  },
+  {
+   "file": "GSR144E_2017-02-17_oseltamivir_s26B.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=OTk3",
+   "date": "2017-02-17",
+   "sha256": "9248f0de5b068b245e1d2924086d2510b3a87373947638fec560cc05632ab639"
+  },
+  {
+   "file": "GSR153E_2019-02-26_ScheduleH_date.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NDExOA==",
+   "date": "2019-02-26",
+   "sha256": "9569c3a9421def9ac44a6847a0d4e37b7ddf514848af61be50587021ce78c6cf"
+  },
+  {
+   "file": "GSR186E_2019-03-06_hydroquinone_H.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NDE0NQ==",
+   "date": "2019-03-06",
+   "sha256": "06cffdd7be7c870c9a147035cfb91de94a9c7d8f6f970777d753112b916a82b8"
+  },
+  {
+   "file": "GSR219E_2020-03-26_HCQ_s26B.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NjMyNw==",
+   "date": "2020-03-26",
+   "sha256": "15503e842e4864de19a425170372e229c6c0dd00b7bb78d3a3abfb7dbbdcdce6"
+  },
+  {
+   "file": "GSR231E_2019-03-20_implementation_408E.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NDI1OA==",
+   "date": "2019-03-20",
+   "sha256": "b4df1fc04571938fddab263931363d72e4e6110c92810d9308879aeb8e52cd86"
+  },
+  {
+   "file": "GSR258E_2021-04-07_tapentadol_H1.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NzE0MA==",
+   "date": "2021-04-07",
+   "sha256": "30a3697ac08ddf4dd55588525548e2b3b3514dc75b00f805d68e1f4d78bec74a"
+  },
+  {
+   "file": "GSR277E_2018-03-23_ScheduleH.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=OTQ5",
+   "date": "2018-03-23",
+   "sha256": "6ee34c250cebf14d7c162410280703dec8e33fcbae6738e52fb3f48523aac079"
+  },
+  {
+   "file": "GSR303E_2017-03-30_ScheduleH.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=OTg2",
+   "date": "2017-03-30",
+   "sha256": "95b731e7f59898b09e56c7f5d8a6f96d2eda6bfeab94d39f17417c052b10dc70"
+  },
+  {
+   "file": "GSR357E_2022-05-18_acitretin_H.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=ODQ1OA==",
+   "date": "2022-05-18",
+   "sha256": "25c1d56e7509ea72fa4b784825dff00f769211ad8185f5af9476926a885a14a4"
+  },
+  {
+   "file": "GSR377E_2026-05-13_pregabalin_H1.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTQyMDU=",
+   "date": "2026-05-13",
+   "sha256": "acaf861e42a06cf2b6af09d3d2eebc9b461b0792c2dc22fe94353ec97f7fa76a"
+  },
+  {
+   "file": "GSR408E_2018-04-26_rule97_steroid_note.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=OTE4",
+   "date": "2018-04-26",
+   "sha256": "a6e989477baa18340ae67c737e81c6bb136faf20013aadad0dedbb0708d3ac23"
+  },
+  {
+   "file": "GSR42E_2017-01-17_ScheduleH.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTAyMQ==",
+   "date": "2017-01-17",
+   "sha256": "eb5d5374857dc5e19e2a3c9075889746f1b27824434338f98862fc176ef332e6"
+  },
+  {
+   "file": "GSR588E_2013-08-30_ScheduleH1.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTM0NA==",
+   "date": "2013-08-30",
+   "sha256": "6bb502c4a258696c309acdcd16db3cd864f42d73174fa162bd74a7843520f7b0"
+  },
+  {
+   "file": "GSR607E_2026-07-08.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTQ0NTc=",
+   "date": "2026-07-08",
+   "sha256": "186e03c421d7e16b733e18f3be6471f4e36e536d5aec16ee131fc175905a7f78"
+  },
+  {
+   "file": "GSR745E_2026-08-19_draft_H1.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTQ2NTc=",
+   "date": "2026-08-19",
+   "sha256": "c3a788f2684ed77fc2d8ad8074876e92325c6c71f533efaa837d285187b69145"
+  },
+  {
+   "file": "GSR794-795E_2018-08-21_oxytocin.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTkyNQ==",
+   "date": "2018-08-21",
+   "sha256": "48ce70634d09885a2d111badbb7d2ccd463c7ef9cc4f6c68e6af0cc651c82a61"
+  },
+  {
+   "file": "GSR95E_2024-02-05_oseltamivir_zanamivir_H1.pdf",
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTA5MDQ=",
+   "date": "2024-02-05",
+   "sha256": "39cc9562ed7677dffb68dce7d4f640bf2b40d864e93e7ed053d5b6136c6d24ef"
+  }
+ ]
+}

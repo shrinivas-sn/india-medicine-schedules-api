@@ -2,3 +2,9 @@
 
 | Date | Decision | Reason |
 |---|---|---|
+| 26/12/2026 | Schedule H is typed from the page images into `ingest/schedule-h-pages.txt`; the build checks every word against the PDF text. | `pdftotext -layout` shifts serials on pages 402 and 406. |
+| 26/12/2026 | H1 serials and spellings come from G.S.R. 588(E), not the 2016 copy. | The copy has no serials there and misspells four names. |
+| 26/12/2026 | Usual spellings and other names are kept apart from the printed name and marked as ours. | The Rules print "Alopurinol", "Tabramycin" and others; a missed match would be a safety problem. |
+| 26/12/2026 | 12th change added: G.S.R. 408(E), with 231(E). | Found because G.S.R. 153(E) and 186(E) refer to a Note 4 the 2016 copy does not have. |
+| 26/12/2026 | Status (in force, omitted, not yet in force) is worked out from dates on each request. | G.S.R. 607(E) starts in January 2027 without a rebuild. |
+| 26/12/2026 | Start dates for "after N days or months" are our count, and the answer says so. | The Gazette does not print the date. |
