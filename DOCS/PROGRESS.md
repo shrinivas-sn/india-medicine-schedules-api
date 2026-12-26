@@ -19,7 +19,27 @@ Newest at the bottom. One entry per finished step: what is done, the command and
 - `npm test` → 19 pass, 0 fail (every named entry is looked up by its printed name and usual spelling).
 - Next: portal files, guides, `api.json`.
 
-## 26/12/2026 21:52 — step 3, portal
+## 26/12/2026 21:50 — step 3, portal
 - All pages, three guides, `api.json`, `about.json`, share image. `manifest.js validate` → `valid`, exit 0.
 - Every guide sample, docs example and API route in `api.json` was requested from the local API: all 200.
 - Next: the checks table, then prove three records.
+
+## 26/12/2026 21:53 — steps 4 and 5, checks and proof
+
+| Check | Result |
+|---|---|
+| real-data-gate | PASS, exit 0 |
+| verify | 23 tests pass, build done, SEO 0 errors and 0 warnings, exit 0 |
+| ui-audit | PASS, exit 0 |
+| pre-pr | exit 3: `row-urls-live`, `live-fields` and `routes-live` fail only because the site is not deployed (404). The other five pass. |
+| leftover text | only the portfolio line of another API in the generated `identity.json` |
+| secrets | none |
+
+| Asked | API answered | Source file says |
+|---|---|---|
+| `protriptyline` | h-417, printed "Protristyline hydrochloride", in force | 2016 copy, PDF page 405: "417. Protristyline hydrochloride" |
+| `tapentadol` | h1-48, in force from 2021-11-01 | G.S.R. 258(E): "48. Tapentadol"; "with effect from the 1st day of November, 2021" |
+| `phenometrazine` | x-10, in force | 2016 copy, PDF page 583: "Phenometrazine" under Schedule X |
+
+- Next: the lead publishes. After deploy, run the pre-pr stage again; the three live checks should pass.
+- Known limit: G.S.R. 607(E) starts about 10 January 2027. The status changes by date on its own; no rebuild is needed. The portal pages show the state on the check date.
