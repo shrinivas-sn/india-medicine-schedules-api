@@ -96,7 +96,7 @@ const COMMON_NAMES = {
   melitracen: 'h-307', methotrexate: 'h-316', mitozantrone: 'h-332', nabumetone: 'h-351', 'glyceryl trinitrate': 'h-361', norethindrone: 'h-362', oxetacaine: 'h-374', penicillamine: 'h-391',
   phenobarbitone: 'h-396', phenylbutazone: 'h-398', propranolol: 'h-415', protriptyline: 'h-417', quetiapine: 'h-420', riluzole: 'h-433', sulfasalazine: 'h-444', serrapeptase: 'h-450',
   rapamycin: 'h-455', 'cromolyn sodium': 'h-459', 'valproic acid': 'h-461', 'divalproex sodium': 'h-461', somatropin: 'h-464', tobramycin: 'h-503', zidovudine: 'h-531', beclometasone: 'h-539',
-  ulobetasol: 'h-547', faropenem: 'h1-28', rifampin: 'h1-41', thioacetazone: 'h1-44', dextroamphetamine: 'x-14', quinalbarbitone: 'x-16', ethchlorvynol: 'x-17', mephobarbital: 'x-18',
+  ulobetasol: 'h-547', faropenem: 'h1-28', rifampin: 'h1-41', thioacetazone: 'h1-44', dextroamphetamine: 'x-14', quinalbarbitone: 'x-16', ethchlorvynol: 'x-17', mephobarbital: 'x-18', phenmetrazine: 'x-10',
 };
 
 test('common spellings of listed drugs are found by lookup and by search', () => withApi({}, async (get) => {
