@@ -17,7 +17,12 @@ export default function MedicineLabel({ data }) {
         </div>
       ))}
       <div className="label__body">
-        {data.rules_now.map((r) => <p key={r.schedule}>{r.summary}</p>)}
+        {data.rules_now.map((r) => (
+          <div key={r.schedule}>
+            <p>{r.summary}</p>
+            {r.label.ndps_note && <p className="muted">{r.label.ndps_note}</p>}
+          </div>
+        ))}
         <ul className="entries">
           {data.entries.map((e) => (
             <li key={e.id}>

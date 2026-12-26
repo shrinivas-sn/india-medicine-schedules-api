@@ -53,7 +53,14 @@ export default function HomePage({ origin }) {
               <p>{answer.error.message}</p>
               {answer.error.closest_names?.length > 0 && <p>{`Close names: ${answer.error.closest_names.join(', ')}`}</p>}
               {answer.error.related_order && <p>{`${answer.error.related_order.number}: ${answer.error.related_order.says}`}</p>}
-              {answer.error.group_entries?.length > 0 && <p>{`Group entries to check: ${answer.error.group_entries.map((g) => g.name).join('; ')}`}</p>}
+              {answer.error.group_entries?.length > 0 && (
+                <details>
+                  <summary>Group entries that may cover it</summary>
+                  <ul className="plain">
+                    {answer.error.group_entries.map((g) => <li key={g.id}>{g.name}</li>)}
+                  </ul>
+                </details>
+              )}
             </div>
           )}
         </div>

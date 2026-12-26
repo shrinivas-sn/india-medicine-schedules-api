@@ -10,4 +10,6 @@
 | 26/12/2026 | Start dates for "after N days or months" are our count, and the answer says so. | The Gazette does not print the date. |
 | 26/12/2026 | A name that is not listed answers 404 `NOT_LISTED` with group entries, close names and a warning. | "Not found" must never read as "no prescription needed": Amoxicillin is only covered by the entry "Antibiotics". |
 | 26/12/2026 | The `/v1` cache header was removed from `vercel.json`; the app sets it. | A rule there would also cache errors. |
+| 26/12/2026 | Look: the printed medicine pack. White board, black ink, one red used for the warning box of rule 97 and the main button. Atkinson Hyperlegible, made for easy reading, with JetBrains Mono for code. | The subject is the label on a prescription pack; it shares no colour, font or layout with the reference. |
+| 26/12/2026 | The home page is a look-up form, not a numbers strip. | It is the one question people have. |
 | 26/12/2026 | Salt and ester words are ignored when matching, and the answer says when the printed form differs. | The Rules list "Cefixime"; pack labels say "Cefixime trihydrate". |

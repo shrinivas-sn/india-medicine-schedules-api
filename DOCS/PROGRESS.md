@@ -18,3 +18,8 @@ Newest at the bottom. One entry per finished step: what is done, the command and
 - Routes: `/v1/medicines?q=`, `/v1/medicines/{name}`, `/v1/schedules`, `/v1/schedules/{id}`, `/v1/changes`, `/v1/meta`.
 - `npm test` → 19 pass, 0 fail (every named entry is looked up by its printed name and usual spelling).
 - Next: portal files, guides, `api.json`.
+
+## 26/12/2026 21:52 — step 3, portal
+- All pages, three guides, `api.json`, `about.json`, share image. `manifest.js validate` → `valid`, exit 0.
+- Every guide sample, docs example and API route in `api.json` was requested from the local API: all 200.
+- Next: the checks table, then prove three records.
