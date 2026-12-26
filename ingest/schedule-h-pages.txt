@@ -1,0 +1,546 @@
+# Schedule H as printed in the CDSCO copy of the Rules (to 31/12/2016), read from the page images.
+# "@ n" starts PDF page n. "serial name". {2},{3},{4} is the printed footnote: omitted by G.S.R. 588(E), 602(E), 724(E).
+# Spelling is exactly as printed. ingest/build-data.mjs checks every word against the PDF's own text.
+@ 401
+1 Abacavir
+2 Abciximab
+3 Acamprosate calcium
+4 Acebutol hydrochloride
+5 Aclarubicin
+6 Albendazole
+7 Alclometasone dipropionate
+8 Actilyse
+9 Acyclovir
+10 Adenosine
+11 Adrenocorticotrophic hormone (acth)
+12 Alendronate sodium
+13 Alopurinol
+14 Alphachymotrypsin
+15 Alprazolam {2}
+16 Alprostadil
+17 Amantadine hydrochloride
+18 Amifostine
+19 Amikacin sulphate
+20 Amiloride hydrochloride
+21 Amineptine
+22 Aminoglutethimide
+23 Amino salicylic acid
+24 Amiodarone hydrochloride
+25 Amitriptyline
+26 Amlodipine besylate
+27 Amoscanate
+28 Amoxopine
+29 Amrinonelactate
+30 Analgin
+31 Androgenic anabolic, oestrogenic & progestational substances
+32 Antibiotics
+33 Apraclonidine
+34 Aprotinin
+35 Organic compound of arsenic
+36 Arteether
+37 Artemether
+38 Artesunate
+39 Articaine hydrochloride
+40 Atenolol
+41 Atracurium besylate injection
+42 Atorvastatin
+43 Auranofin
+44 Azathioprine
+45 Aztreonam
+46 Bacampicillin
+47 Baclofen
+48 Balsalazide
+49 Bambuterol
+50 Barbituric acid
+51 Basiliximab
+52 Benazepril hydrochloride
+53 Benidipine hydrochloride
+54 Benserazide hydrochloride
+55 Betahistine dihydrochloride
+56 Bethanidine sulphate
+57 Bezafibrate
+58 Bicalutamide
+59 Biclotymol monohydrate /lactate
+60 Bifonazole
+61 Bimatoprost
+62 Biperiden hydrochloride
+63 Biphenyl acetic acid
+64 Bitoscanate
+65 Bleomycin
+66 Primonidine tartrate
+67 Bromhexine hydrocloride
+68 Bromocriptine mesylate
+69 Budesonide
+70 Bulaquine
+71 Bupivacaine hydrochloride
+72 Bupropion
+73 Buspirone
+74 Butenafine hydrochloride
+75 Butorphanol tartrate
+@ 402
+76 Cabergoline
+77 Calcium dobesilate
+78 Candesartan
+79 Capecitabine
+80 Captopril
+81 Carbidopa
+82 Carbocisteine
+83 Carboplatin
+84 Carboquone
+85 Carisoprodol
+86 L-carnitine
+87 Carteolol hydrochloride
+88 Carvedilol
+89 Cefadroxyl
+90 Cefatoxime sodium
+91 Cefazolin sodium
+92 Cefdinir {2}
+93 Cefepime hydrochloride {2}
+94 Cefetamet pivoxil {2}
+95 Cefpirome {2}
+96 Cefpodoximepoxetil {2}
+97 Ceftazidime pentahydrate {2}
+98 Ceftizoxime sodium {2}
+99 Cefuroxime
+100 Celecoxib
+101 Centchroman
+102 Centbutindole
+103 Centpropazine
+104 Cetirizine hydrochloride
+105 Chlordiazepoxide {2}
+106 Chlormezanone
+107 *** {3}
+108 Chlorpromazine
+109 Chlorzoxazone
+110 Ciclopiroxolamine
+111 Cimetidine
+112 Cinnarizine
+113 Ciprofloxacin hydrochloride
+114 Cisplatin
+115 Citalopram hydrobromide
+116 Clarithromycin
+117 Clavulanic acid
+118 Clidiniumbromide
+119 Clindamycin
+120 Clobazam
+121 Clobetasol propenate
+122 Clobetasone 17-butyrate
+123 Clofazimine {2}
+124 Clofibrate
+125 Clonazepam
+126 Clonidine hydrochloride
+127 Clopamide
+128 Clopidogrel bisulphate
+129 Clostebolacetate
+130 Clotrimazole
+131 Clozapine
+132 Codeine {2}
+133 Colchicine
+134 Corticosteroids
+135 Cotrimoxazole
+136 Cyclandelate
+137 Cyclosporins
+138 Daclizumab
+139 Danazole
+140 Dapsone
+141 Desloratadine
+142 Desogestrol
+143 Dexrazoxane
+144 Dextranomer
+145 *** {2}
+146 Dextropropoxyphene
+147 Diazepam {2}
+148 Diazoxide
+149 Diclofenac sodium/potassium/acid
+150 Dicyclomin hydrochloride
+151 Didanosine
+152 Digoxine
+153 Dilazep hydrochloride
+154 Diltiazem
+155 Dinoprostone
+156 Diphenoxylate, its salts {2}
+157 Dipivefrin hydrochloride
+158 Di-sodiumpamidronate
+159 Disopyramide
+160 Docetaxel
+161 Domperidone
+162 Donepezil hydrochloride
+163 Dopamine hydrochloride
+164 Dothiepin hydrochloride
+165 Doxapram hydrochloride
+166 Doxazosin mesylate
+167 Doxepin hydrochloride
+@ 403
+168 Doxorubicin hydrochloride
+169 Drotrecogin-alpha
+170 Ebastine
+171 Econozole
+172 Efavirenz
+173 Enalapril meleate
+174 Enfenamic acid
+175 Epinephrine
+176 Epirubicine
+177 Eptifibatide
+178 Ergot, alkaloids of whether hydrogenated or not, their homologoues, salts
+179 Esomeprazole
+180 Estradiol succinate
+181 Estramustine phosphate
+182 Etanercept
+183 Ethacridine lactate
+184 Ethambutol hydrochloride {2}
+185 Ethamsylate
+186 Ethinyloestradiol
+187 Ethionamide {2}
+188 Etidronate disodium
+189 Etodolac
+190 Etomidate
+191 Etoposide
+192 Exemestane
+193 Famciclovir
+194 Famotidine
+195 Fenbendazole
+196 Fenofibrate
+197 Fexofenadine
+198 Finasteride
+199 Flavoxate hydrochloride
+200 5-fluorouracil
+201 Fludarabine
+202 Flufenamic acids
+203 Flunarizine hdrochloride
+204 Fluoxetine ydrochloride
+205 Flupenthixol
+206 Fluphenazine enanthate and decanoate
+207 Flurazepam
+208 Flurbiprofen
+209 Flutamide
+210 Fluticasone propionate
+211 Fluvoxamine maleate
+212 Formestane
+213 Fosfestril sodium
+214 Fosinopril sodium
+215 Fossphenytoin sodium
+216 Fotemustine
+217 Gabapentin
+218 Galanthamine hydrobromide
+219 Galamine, its salts, its quaternary compound
+220 Gancyclovir
+221 Ganirelix
+222 Gatifloxacin
+223 Gemcitabine
+224 Gemfibrozil
+225 Gemtuzumab
+226 Genodeoxycholic acid
+227 Gliclazide
+228 Glimepiride
+229 Glucagon
+230 Glycopyrrolate
+231 Glydiazinamide
+232 Goserelin acetate
+233 Granisetron
+234 Guanethidine
+235 Gugulipid
+236 Halogenated hydroxyquinolines
+237 Haloperidol
+238 Heparin
+239 Hepatitis b. Vaccine
+240 Hyaluronidase
+241 Hydrocorisone 17-butyrate
+242 Hydrotalcite
+243 Hydroxizine
+244 Ibuprofen
+245 Idebenone
+246 Indapamide
+247 Imipramine
+248 Indinavir sulphate
+249 Indomethacin
+250 Insulin human
+251 Interferon
+252 Intravenous fat emulsion
+253 Iobitridol
+254 Iohexol
+255 Iopamidol
+256 Iomeprol
+257 Iopromide
+258 Irbesartan
+259 Irinotecan hydrochloride
+@ 404
+260 Iron preparation for parenteral use
+261 Isepamicine
+262 Isocarboxside
+263 Isoflurane
+264 Isonicotnic acid hydrazine and other-hydragine derivatives of isonicotinic acid
+265 Isosorbide dinitrate/ mononitrate
+266 Isotretinoin
+267 Isoxsuprine
+268 Itopride
+269 *** {4}
+270 Ketoconazole
+271 Ketoprofen
+272 Ketorolactromethamine
+273 Labetalol hydrochloride
+274 Lacidipine
+275 Lamivudine
+276 Lamotrigine
+277 Latanoprost
+278 Lefunomide
+279 Lercanidipine hydrochloride
+280 Letrozole
+281 Leuprolide acetate
+282 Levamesole
+283 Levarterenol
+284 Levobunolol
+285 Levocetirizine
+286 Levodopa
+287 Levofloxacin {2}
+288 Levovist
+289 Lidoflazine
+290 Linezplid
+291 Lithium carbonate
+292 Lofepramine decanoate
+293 Loperamide
+294 Lorazepam
+295 Losartan potassium
+296 Loteprednol
+297 Lovastatin
+298 Loxapine
+299 Mebendazole
+300 Mebeverine hydrochloride
+301 Medroxyprogesterone acetate
+302 Mefenamic acid
+303 Mefloquine hydrochloride
+304 Megestrol acetate
+305 Meglumine iocarmate
+306 Melagenina
+307 Elitracenhydrochloride
+308 Meloxicam
+309 Mephenesin, its esters
+310 Mephentermine
+311 Meropenam {2}
+312 Mesterolone
+313 Metaxalone
+314 Methicillin sodium
+315 Methocarbamol
+316 Methotraxate
+317 Metoclopramide
+318 Metoprolol tartrate
+319 Metrizamide
+320 Metronidazole
+321 Mexiletine hydrochloride
+322 Mianserin hydrochloride
+323 Miconazole
+324 Midazolam {2}
+325 Mifepristone
+326 Milrinone lactate
+327 Miltefosine
+328 Minocycline
+329 Minoxidil
+330 Mirtazapine
+331 Misoprostol
+332 Mitoxantrone hydrochloride
+333 Mizolastine
+334 Moclobemide
+335 Mometasone furoate
+336 Montelukast sodium
+337 Morphazinamide hydrochloride
+338 Mosapride
+339 Moxifloxacin {2}
+340 Mycophenolate mofetil
+341 Nadifloxacin
+342 Nadolol
+343 Nafarelin acetate
+344 Nalidixic acid
+345 Naproxen
+346 Narcotics drugs listed in Narcotic Drugs & Psychotropic Substances Act, 1985
+@ 405
+347 Natamycin
+348 Nateglinide
+349 N-butyl-2-cyanoacrylate
+350 Nebivolol
+351 Nebumetone
+352 Nelfinavir mesilate
+353 Netilmicin sulphate
+354 Nevirapine
+355 Nicergoline
+356 Nicorandil
+357 Nifedipine
+358 Nimesulide
+359 Nimustine hydrochloride
+360 Nitrazepam {2}
+361 Nitroglycerin
+362 Norethisterone enanthate
+363 Norfloxacin
+364 Octylonium bromide
+365 Ofloxacin
+366 Olanzapine
+367 Omeprazole
+368 Ornidazole
+369 Orphenadrine
+370 Orthoclone sterile
+371 Oxazepam
+372 Oxazolidine
+373 Oxcarbazepine
+374 Oxethazaine hydrochloride
+375 Oxiconazole
+376 Oxolinic acid
+377 Oxprenolol hydrochloride
+378 Oxybutynin chloride
+379 Oxyfedrine
+380 Oxymetazoline
+381 Oxyphenbutazone
+382 Oxytocin
+383 Ozothine
+384 Paclitaxel
+385 Pancuronium bromide
+386 Pantoprazole
+387 Para-amino benzene sulphonamide, its salts & derivatives
+388 Parp-amino salicylic acid, its salts, its derivatives
+389 Parecoxib
+390 Paroxetine hydrochloride
+391 D-penicilamine
+392 Pentazocine {2}
+393 Pentoxifylline
+394 Pepleomycin
+395 Phenelzineh sulphate
+396 Phenobarbital
+397 Phenothiazine, derivatives of and salts of its derivatives
+398 Phenylbutazine
+399 Pimozide
+400 Pindolol
+401 Pioglitazone hydrochloride
+402 Piracetam
+403 Piroxicam
+404 Pituitory gland, active principles of, not otherwise specified in this schedule and their salts
+405 Polidocanol
+406 Polyestradiol phosphate
+407 Poractant alfa
+408 Praziquantel
+409 Prednimustine iothalamates
+410 Prednisolone stearoylglycolate
+411 Prenoxdiazinhydro-chloride
+412 Promazine hydrochloride
+413 Promegestone
+414 Propafenon hydrochloride
+415 Propanolol hydrochloride
+416 Propofol
+417 Protristyline hydrochloride
+418 Pyrazinamide {2}
+419 Pyrvinium
+420 Quetiapine fumerate
+421 Quinapril
+422 Quinidine sulphate
+423 Rabeprazole
+424 Racecadotril
+425 Raloxifene hydrochloride
+@ 406
+426 Ramipril hydrochloride
+427 Ranitidine
+428 Rauwolfia, alkaloids of, their salts, derivatives of the alkaloids or rauwolfia
+429 Reboxetine
+430 Repaglinide
+431 Reproterol hydrochloride
+432 Rilmenidine
+433 Riluzone
+434 Risperidone
+435 Ritonavir
+436 Ritodrine hydrochloride
+437 Rituximab
+438 Rivastigmine
+439 Rocuronium bromide
+440 Ropinirole
+441 Rosoxacin
+442 Rosiglitazone meleate
+443 Salbutamol sulphate
+444 Salicyl-azo-sulphapyridine
+445 Salmon calcitonin
+446 Saquinavir
+447 Satranidazole
+448 Secnidazole
+449 Septopal beads & chains
+450 Serratiopeptidase
+451 Sertraline hydrochloride
+452 Sibutramine hydrochloride
+453 Sildenafil citrate
+454 Simvastatin
+455 Sirolimus
+456 Sisomicin sulphate
+457 S-neominophagen
+458 Sodiumpico sulphate
+459 Sodium cromoglycate
+460 Sodium hyaluronate
+461 Sodium valproate
+462 Sodium and maglumine iothalamates
+463 Somatostatin
+464 Somatotropin
+465 Sotalol
+466 Sparfloxacin {2}
+467 Spectinomycin hydrochloride
+468 Spironolactone
+469 Stavudine
+470 Sucralfate
+471 Sulphadoxine
+472 Sulphamethoxine
+473 Sulphamethoxypyridazine
+474 Sulphaphenazole
+475 Sulpiride
+476 Sulprostone hydrochloride
+477 Sumatriptan
+478 Tacrine hydrochloride
+479 Tamsulosin hydrochloride
+480 Trapidil
+481 Tegaserod maleate
+482 Teicoplanin
+483 Telmisartan
+484 Temozolamide
+485 Terazosin
+486 Terbutaline sulphate
+487 Terfenadine
+488 Terizidone
+489 Terlipressin
+490 Testosteroneun decoanoate
+491 Teratolol hydrochloride
+492 Thalidomide
+493 Thiacetazone {2}
+494 Thiocolchicoside
+495 Thiopropazate, its salts
+496 Thymogene
+497 Thymosin-alpha1
+498 Tiaprofenic acid
+499 Tibolone
+500 Timolol maleate
+501 Tinidazole
+502 Tizanidine
+503 Tabramycin
+504 Tolfenamic acid
+505 Topiramate
+506 Topotecan hydrochloride
+507 Tramadolhydrochloride {2}
+508 Tranexamic acid
+509 Tranylcypromine, its salts
+510 Trazodone
+@ 407
+511 Tretinoin
+512 Trifluperazine
+513 Trifluperidol hydrochloride
+514 Triflusal
+515 Trimetazidine dihydrochloride
+516 Trimipramine
+517 Tripotassium dicitrate bismuthate
+518 Tromantadine hydrochloride
+519 Urokinase
+520 Valsartan
+521 Vasopressin
+522 Vecuronium bromide
+523 Venlafaxine hydrochloride
+524 Verapamil hydrochloride
+525 Verteporfin
+526 Vincristine sulphate
+527 Vinblastine sulphate
+528 Vindesine sulphate
+529 Vinorelbine tatrate
+530 Xipamide
+531 Zidovudine hydrochloride
+532 Ziprasidone hydrochloride
+533 Zoledronic acid
+534 Zolpidem {2}
+535 Zopiclone
+536 Zuclopenthixol
