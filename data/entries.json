@@ -252,7 +252,9 @@
   "serial": 12,
   "printed_name": "Alendronate sodium",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Alendronic acid"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -894,7 +896,9 @@
   "serial": 41,
   "printed_name": "Atracurium besylate injection",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Atracurium"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -1290,7 +1294,9 @@
   "serial": 59,
   "printed_name": "Biclotymol monohydrate /lactate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Biclotymol"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -1884,7 +1890,10 @@
   "serial": 86,
   "printed_name": "L-carnitine",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Levocarnitine",
+   "Carnitine"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -3276,7 +3285,11 @@
   "serial": 149,
   "printed_name": "Diclofenac sodium/potassium/acid",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Diclofenac",
+   "Diclofenac sodium",
+   "Diclofenac potassium"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -3716,7 +3729,9 @@
   "serial": 169,
   "printed_name": "Drotrecogin-alpha",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Drotrecogin alfa"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -4070,7 +4085,9 @@
   "serial": 185,
   "printed_name": "Ethamsylate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Etamsylate"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -4538,7 +4555,11 @@
   "serial": 206,
   "printed_name": "Fluphenazine enanthate and decanoate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Fluphenazine",
+   "Fluphenazine enanthate",
+   "Fluphenazine decanoate"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -5508,7 +5529,9 @@
   "serial": 250,
   "printed_name": "Insulin human",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Insulin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -5840,7 +5863,11 @@
   "serial": 265,
   "printed_name": "Isosorbide dinitrate/ mononitrate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Isosorbide",
+   "Isosorbide dinitrate",
+   "Isosorbide mononitrate"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -7625,7 +7652,9 @@
   "serial": 346,
   "printed_name": "Narcotics drugs listed in Narcotic Drugs & Psychotropic Substances Act, 1985",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "NDPS narcotic drugs"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -9542,7 +9571,7 @@
   "schedule": "H",
   "serial": 433,
   "printed_name": "Riluzone",
-  "usual_spelling": null,
+  "usual_spelling": "Riluzole",
   "other_names": [],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -9811,7 +9840,9 @@
   "serial": 445,
   "printed_name": "Salmon calcitonin",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Calcitonin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",

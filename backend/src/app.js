@@ -5,27 +5,28 @@ const path = require('node:path');
 const express = require('express');
 const cors = require('cors');
 const { rateLimit } = require('express-rate-limit');
-const { ApiError, SOURCE_NAME, createPortsService } = require('./ports-service');
+const { ApiError, createService } = require('./service');
 
 const NAME = 'India Medicine Schedules API';
 const ENDPOINTS = [
   'GET /health',
-  'GET /v1/ports[?coast=east|west]',
-  'GET /v1/traffic[?port=&from=&to=]',
-  'GET /v1/traffic/latest',
-  'GET /v1/ranking[?year=2024-25]',
-  'GET /v1/turnaround[?port=&from=&to=]',
-  'GET /v1/pre-berthing[?port=&from=&to=]',
-  'GET /v1/employment[?port=&year=]',
+  'GET /v1/medicines?q=[&schedule=H|H1|X][&status=][&limit=&offset=]',
+  'GET /v1/medicines/{name}',
+  'GET /v1/schedules',
+  'GET /v1/schedules/{id}[?status=][&limit=&offset=]',
+  'GET /v1/changes[?schedule=&status=]',
   'GET /v1/meta',
 ];
+
+// One day on the CDN. Each answer carries as_of, the date its status was worked out for.
+const CACHE = 'public, max-age=0, s-maxage=86400';
 
 const distDir = path.resolve(__dirname, '..', '..', 'frontend', 'dist');
 const PAGES = ['/', '/docs', '/playground', '/guides', '/status', '/about'];
 
 function createApp(options = {}) {
   const app = express();
-  const service = options.service ?? createPortsService(options);
+  const service = options.service ?? createService(options);
   const { meta } = service;
 
   app.set('trust proxy', options.trustProxy ?? 1);
@@ -39,6 +40,7 @@ function createApp(options = {}) {
   );
 
   app.use((req, res, next) => {
+    res.setHeader('Cache-Control', 'no-store'); // successful pages and /v1 answers replace this
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('X-Frame-Options', 'DENY');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
@@ -70,7 +72,7 @@ function createApp(options = {}) {
       meta: {
         ...extraMeta,
         attribution: meta.attribution,
-        source: SOURCE_NAME,
+        source: meta.source,
         source_url: meta.source_url,
         license: meta.license,
         latest_fetched_at: meta.latest_fetched_at,
@@ -79,14 +81,13 @@ function createApp(options = {}) {
   };
 
   const handleInfo = (req, res) => {
-    if (req.path === '/health') {
-      res.setHeader('Cache-Control', 'no-store');
-    }
     sendOk(res, {
       name: NAME,
-      description: "Free, keyless REST API for annual cargo traffic, vessel turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official MoPSW tables.",
+      description: "Which Indian drug schedule (H, H1 or X) a medicine is in, and the selling rule that follows.",
       counts: meta.counts,
-      coverage: meta.availability,
+      checked_on: meta.checked_on,
+      completeness: meta.completeness,
+      disclaimer: meta.disclaimer,
       endpoints: ENDPOINTS,
       rate_limit: '100 requests per 15 minutes per IP address on each server instance',
       status: 'operational',
@@ -114,30 +115,19 @@ function createApp(options = {}) {
 
   const v1 = express.Router();
   v1.use(limiter);
-  const cached = (res) => res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
-
-  const routeMap = [
-    ['/ports', (q) => service.listPorts(q)],
-    ['/traffic/latest', () => service.getLatestTraffic()],
-    ['/traffic', (q) => service.getTraffic(q)],
-    ['/ranking', (q) => service.getRanking(q)],
-    ['/turnaround', (q) => service.getTurnaround(q)],
-    ['/pre-berthing', (q) => service.getPreBerthing(q)],
-    ['/employment', (q) => service.getEmployment(q)],
-  ];
-
-  for (const [route, fn] of routeMap) {
+  const answer = (route, fn) =>
     v1.get(route, (req, res) => {
-      const { rows, meta: filters } = fn(req.query);
-      cached(res);
-      sendOk(res, rows, { count: rows.length, ...filters });
+      const { data, meta: extra } = fn(req);
+      res.setHeader('Cache-Control', CACHE);
+      sendOk(res, data, extra);
     });
-  }
 
-  v1.get('/meta', (req, res) => {
-    cached(res);
-    sendOk(res, meta, { count: 1 });
-  });
+  answer('/medicines', (req) => service.search(req.query));
+  answer('/medicines/:name', (req) => service.medicine(req.params.name));
+  answer('/schedules', () => service.listSchedules());
+  answer('/schedules/:id', (req) => service.schedule(req.params.id, req.query));
+  answer('/changes', (req) => service.changes(req.query));
+  answer('/meta', () => ({ data: meta, meta: { count: 1 } }));
 
   v1.use((req, res) => {
     res.status(404).json({

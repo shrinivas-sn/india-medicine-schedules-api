@@ -8,8 +8,13 @@ Newest at the bottom. One entry per finished step: what is done, the command and
 - G.S.R. 588(E) of 2013 (creates H1) downloaded; its 26 omissions equal the 26 named footnote-2 rows in the 2016 copy.
 - Next: `ingest/build-data.mjs`, then `test/data.test.js`.
 
-## 26/12/2026 21:45 — step 1, data
+## 26/12/2026 21:41 — step 1, data
 - Own sweep of the CDSCO Gazette list from January 2017: 363 rows, 354 with searchable text, searched for Schedule H, H1, X, rules 65 and 97, steroid. No further final change found.
 - `node ingest/build-data.mjs` → `{"entries":622,"named_entries":617,"schedule_h_serials":552,"schedule_h1_serials":52,"schedule_x_names":16,"notifications":15}`
 - `node --test test/*.test.js` → 8 pass, 0 fail.
 - Next: `backend/src/service.js`, `app.js`, `backend/test/api.test.js`.
+
+## 26/12/2026 21:47 — step 2, API
+- Routes: `/v1/medicines?q=`, `/v1/medicines/{name}`, `/v1/schedules`, `/v1/schedules/{id}`, `/v1/changes`, `/v1/meta`.
+- `npm test` → 19 pass, 0 fail (every named entry is looked up by its printed name and usual spelling).
+- Next: portal files, guides, `api.json`.
