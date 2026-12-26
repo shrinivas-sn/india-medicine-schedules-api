@@ -3,52 +3,37 @@ import { SITE_NAME } from './site.js';
 
 const PAGES = {
   '/': {
-    title: `${SITE_NAME} — Keyless Indian Port Data`,
-    description: "Free, keyless REST API for cargo traffic, turnaround time, pre-berthing detention, and workforce across India's 12 major ports.",
+    title: `${SITE_NAME}: H, H1 and X`,
+    description: 'Free, keyless REST API that tells you which Indian drug schedule (H, H1 or X) a medicine is in and the selling rule that follows.',
   },
   '/docs': {
     title: `API Docs | ${SITE_NAME}`,
-    description: 'Endpoint reference, query parameters, error codes, response envelope, and live curl examples for India Medicine Schedules API.',
+    description: 'Endpoints, parameters, error codes and curl examples for looking up Schedule H, H1 and X medicines in India.',
   },
   '/playground': {
-    title: `API Playground | ${SITE_NAME}`,
-    description: 'Try live GET requests against India Medicine Schedules API for traffic, rankings, turnaround time, and employment.',
+    title: `Playground | ${SITE_NAME}`,
+    description: 'Send live requests for a medicine name, a schedule or a list of Gazette changes and read the JSON answer.',
   },
   '/guides': {
     title: `Guides | ${SITE_NAME}`,
-    description: 'Practical guides for ranking India major ports, querying legacy aliases, and interpreting turnaround and detention metrics.',
+    description: 'Short answers on Schedule H, H1 and X: how to check a medicine, how the three differ, and what was added to H1.',
   },
   '/status': {
-    title: `Status & Coverage | ${SITE_NAME}`,
-    description: 'Per-port dataset coverage, data.gov.in resource UUIDs, update dates, and reconciliation caveats for all 12 major ports.',
+    title: `Status and Sources | ${SITE_NAME}`,
+    description: 'When the schedules were last checked, what may be missing, and every Gazette notification used with its start date.',
   },
   '/about': {
-    title: `About & Contact | ${SITE_NAME}`,
-    description: 'Why India Medicine Schedules API exists, its official MoPSW source licence, maintainer details, and contact options.',
+    title: `About and Contact | ${SITE_NAME}`,
+    description: 'Why this API exists, how the schedules are read from the Drugs Rules and the Gazette, who built it, and how to report an error.',
   },
   '/404': {
     title: `Page Not Found | ${SITE_NAME}`,
-    description: 'The requested page does not exist on India Medicine Schedules API.',
+    description: 'This page does not exist. Go back to the home page to look up a medicine.',
   },
 };
 
 export function metaForPath(route) {
   if (PAGES[route]) return PAGES[route];
-  if (route.startsWith('/guides/')) {
-    const id = route.slice('/guides/'.length);
-    const guide = GUIDES.find((g) => g.id === id);
-    if (guide) {
-      const shortTitles = {
-        'india-major-ports-rankings-2024-25': 'Rank India Major Ports (FY 2024-25) | Major Ports API',
-        'compare-overseas-coastal-cargo': 'Overseas vs Coastal Cargo (1950-2025) | Major Ports API',
-        'turnaround-and-pre-berthing-metrics': 'Port Turnaround & Detention Metrics | Major Ports API',
-      };
-      return {
-        title: shortTitles[id] || `${guide.title.slice(0, 42)} | Major Ports API`,
-        description: guide.summary,
-        guide,
-      };
-    }
-  }
-  return PAGES['/404'];
+  const guide = route.startsWith('/guides/') && GUIDES.find((g) => g.id === route.slice('/guides/'.length));
+  return guide ? { title: guide.metaTitle, description: guide.summary, guide } : PAGES['/404'];
 }

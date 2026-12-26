@@ -40,3 +40,7 @@ test('built dist emits all prerendered pages, 404.html, and GEO files without li
     assert.ok(!html.includes('href="/llms.txt"'), `${htmlRel} must not link llms.txt`);
   }
 });
+
+test('llms files link the about page', () => {
+  for (const rel of ['llms.txt', 'llms-full.txt']) assert.match(readFileSync(join(DIST, rel), 'utf8'), /\/about\b/);
+});

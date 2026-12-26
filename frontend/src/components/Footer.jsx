@@ -1,18 +1,18 @@
 import { Link } from 'react-router-dom';
 import identity from '../content/identity.json';
-import { LICENSE_URL } from '../content/site';
 
 export default function Footer() {
   const { person, project } = identity;
   return (
     <footer className="site-footer">
       <div className="wrap footer-grid">
-        <div className="footer-meta">
-          <p className="footer-byline">
+        <div>
+          <p>
             Built by <a href={person.url} rel="noopener noreferrer">{person.name}</a>
           </p>
           <p>
-            Data: MoPSW via data.gov.in (<a href={LICENSE_URL} target="_blank" rel="noopener noreferrer">GODL</a>).
+            Data: Drugs Rules, 1945 and Gazette notifications, via{' '}
+            <a href={project.sourceUrl} target="_blank" rel="noopener noreferrer">CDSCO</a>. Not legal or medical advice.
           </p>
         </div>
         <nav className="footer-links" aria-label="Footer">

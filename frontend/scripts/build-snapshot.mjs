@@ -1,42 +1,22 @@
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const DATA = join(ROOT, 'data');
 const OUT_DIR = join(ROOT, 'frontend', 'src', 'generated');
+const { createService } = createRequire(import.meta.url)(join(ROOT, 'backend', 'src', 'service.js'));
 
-const read = (name) => JSON.parse(readFileSync(join(DATA, name), 'utf8'));
-
-const ports = read('ports.json');
-const traffic = read('traffic.json');
-const meta = read('meta.json');
-
-const latest2024 = traffic
-  .filter((r) => r.year === '2024-25')
-  .map((r) => {
-    const p = ports.find((x) => x.slug === r.port);
-    return {
-      port: r.port,
-      short_name: p?.short_name ?? r.port,
-      state: p?.state ?? '',
-      coast: p?.coast ?? '',
-      year: r.year,
-      overseas_total: r.overseas_total,
-      coastal_total: r.coastal_total,
-      total_traffic: r.total_traffic,
-    };
-  })
-  .sort((a, b) => b.total_traffic - a.total_traffic);
-
-const paradipSeries = traffic
-  .filter((r) => r.port === 'paradip' && r.start_year >= 2005)
-  .map((r) => ({ year: r.year, total: r.total_traffic, overseas: r.overseas_total, coastal: r.coastal_total }));
+// The pages show the state on the day the sources were last checked, so every build gives the same text.
+const { meta } = createService();
+const service = createService({ now: () => new Date(`${meta.checked_on}T12:00:00+05:30`) });
+const schedules = service.listSchedules().data.map((s) => ({ ...s, label: service.schedule(s.id, { limit: '1' }).data.label }));
+const changes = service.changes({}).data;
+const { name, checked_on, completeness, disclaimer, source_url, counts } = meta;
 
 mkdirSync(OUT_DIR, { recursive: true });
 writeFileSync(
   join(OUT_DIR, 'snapshot.json'),
-  `${JSON.stringify({ meta, ports, latest2024, paradipSeries }, null, 2)}\n`,
-  'utf8',
+  `${JSON.stringify({ meta: { name, checked_on, completeness, disclaimer, source_url, counts }, schedules, changes, example: service.medicine('Alprazolam').data }, null, 2)}\n`,
 );
-console.log(`[snapshot] wrote ${ports.length} ports, ${latest2024.length} 2024-25 rows`);
+console.log(`[snapshot] ${schedules.length} schedules, ${changes.length} notifications`);

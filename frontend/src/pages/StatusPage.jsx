@@ -1,79 +1,55 @@
 import StatusBadge from '../components/StatusBadge';
+import { longDate } from '../content/format';
+import identity from '../content/identity.json';
 import snapshot from '../generated/snapshot.json';
 
-function fmt(n) {
-  return Number(n).toLocaleString('en-IN');
-}
-
 export default function StatusPage() {
-  const { meta, ports } = snapshot;
+  const { meta, changes } = snapshot;
   return (
     <div className="wrap section">
       <div className="measure">
-        <h1>Status &amp; coverage</h1>
-        <p>
-          Snapshot fetched on <strong>{meta.latest_fetched_at.slice(0, 10)}</strong> from MoPSW resources on
-          data.gov.in. Traffic spans <code>{meta.availability.traffic_first_year}</code> to{' '}
-          <code>{meta.availability.traffic_last_year}</code> across {meta.counts.ports} major ports.
-        </p>
+        <h1>Status and sources</h1>
+        <p>{`Sources last checked on ${longDate(meta.checked_on)}.`}</p>
+        <p>{meta.completeness}</p>
+        <p className="notice">{meta.disclaimer}</p>
       </div>
 
-      <div className="table-scroll" role="region" aria-label="Per-port dataset coverage" tabIndex={0}>
+      <h2>Notifications used</h2>
+      <div className="table-scroll" role="region" aria-label="Gazette notifications" tabIndex={0}>
         <table className="data-table">
           <thead>
             <tr>
-              <th scope="col">Port</th>
+              <th scope="col">Notification</th>
+              <th scope="col">What it does</th>
+              <th scope="col">Starts</th>
               <th scope="col">Status</th>
-              <th scope="col">Range</th>
-              <th scope="col" className="num">Rows</th>
-              <th scope="col" className="num">Latest (&apos;000 MT)</th>
-              <th scope="col">OGD Updated</th>
             </tr>
           </thead>
           <tbody>
-            {ports.map((p) => {
-              const current = p.last_year === '2024-25';
-              return (
-                <tr key={p.slug}>
-                  <td>
-                    <strong>{p.short_name}</strong>
-                    <div className="muted" style={{ fontSize: '0.8rem' }}><code>{p.slug}</code></div>
-                  </td>
-                  <td>
-                    <StatusBadge tone={current ? 'ok' : 'warn'}>{current ? '2024-25' : `stops ${p.last_year}`}</StatusBadge>
-                  </td>
-                  <td>{p.first_year} &ndash; {p.last_year}</td>
-                  <td className="num">{p.years_count}</td>
-                  <td className="num">{fmt(p.latest_total_traffic)}</td>
-                  <td>{p.updated_date ? p.updated_date.slice(0, 10) : '—'}</td>
-                </tr>
-              );
-            })}
+            {changes.map((c) => (
+              <tr key={c.id}>
+                <td>
+                  <a href={c.url} target="_blank" rel="noopener noreferrer">{c.number}</a>
+                  <div className="muted nowrap">{longDate(c.date)}</div>
+                </td>
+                <td>
+                  {c.summary}
+                  {c.in_force_note && <div className="muted">{c.in_force_note}</div>}
+                </td>
+                <td className="nowrap">{longDate(c.in_force_from)}</td>
+                <td><StatusBadge status={c.status} /></td>
+              </tr>
+            ))}
           </tbody>
         </table>
       </div>
 
-      <section className="measure" style={{ marginTop: '1.5rem' }}>
-        <h2>Additional tables</h2>
+      <div className="measure">
+        <h2>Not provided</h2>
         <ul className="plain">
-          <li>Turnaround time (days): <code>{meta.availability.turnaround}</code> ({meta.counts.turnaround_rows} rows)</li>
-          <li>Pre-berthing detention (hours): <code>{meta.availability.pre_berthing}</code> ({meta.counts.pre_berthing_rows} rows)</li>
-          <li>Port workforce: <code>{meta.availability.employment}</code> ({meta.counts.employment_rows} rows)</li>
+          {identity.project.notProvided.map((item) => <li key={item}>{item}</li>)}
         </ul>
-
-        <h2>Known caveats</h2>
-        <ul className="plain">
-          {meta.caveats.map((c) => (
-            <li key={c}>{c}</li>
-          ))}
-        </ul>
-
-        {meta.reconciliation_warnings?.length > 0 && (
-          <div className="notice">
-            <strong>Official table rounding notes:</strong> {meta.reconciliation_warnings.join('; ')}.
-          </div>
-        )}
-      </section>
+      </div>
     </div>
   );
 }

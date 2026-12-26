@@ -1,14 +1,64 @@
 {
   "manifest_version": 1,
-  "slug": "",
-  "name": "",
-  "one_liner": "",
-  "category": null,
-  "repo": null,
-  "source": { "name": null, "url": null, "license": null },
-  "not_provided": [],
-  "stack": null,
-  "deploy": { "portal_url": null, "api_base_url": null, "health_path": null, "warmup_path": null },
-  "routes": [],
-  "submission": { "terms": [], "targets": [] }
+  "slug": "india-medicine-schedules",
+  "name": "India Medicine Schedules API",
+  "one_liner": "Free, keyless REST API for India's Schedule H, H1 and X medicines: which schedule a drug is in, the selling rule, and the Gazette changes.",
+  "category": "Health",
+  "repo": "https://github.com/shrinivas-sn/india-medicine-schedules-api",
+  "source": {
+    "name": "Drugs Rules, 1945 and Gazette notifications, published by CDSCO",
+    "url": "https://cdsco.gov.in/opencms/opencms/en/Notifications/Gazette-Notifications/",
+    "license": "Official Gazette matter, reproducible under section 52(1)(q) of the Copyright Act, 1957"
+  },
+  "not_provided": [
+    "Certainty that the list is complete: it is probably complete, and every answer gives the date we last checked",
+    "Brand names and which brand contains which drug",
+    "Schedules other than H, H1 and X, including G, K and the brand list H2",
+    "Banned or restricted drugs and combinations (section 26A orders)",
+    "Which drugs come under the NDPS Act, 1985",
+    "Whether G.S.R. 219(E) of 2020 on Hydroxychloroquine is still in force",
+    "Names of five omitted entries that the official copy prints as [***]",
+    "The full record-keeping rules for Schedule X purchases and sales",
+    "Legal or medical advice"
+  ],
+  "stack": { "runtime": "node22", "backend": "express5", "frontend": "react18-vite5", "storage": "committed-json" },
+  "deploy": {
+    "portal_url": "https://india-medicine-schedules-api.vercel.app",
+    "api_base_url": "https://india-medicine-schedules-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/about", "base": "portal", "kind": "page" },
+    { "path": "/v1/medicines/alprazolam", "base": "api", "kind": "api" },
+    { "path": "/v1/medicines?q=cef&schedule=H1", "base": "api", "kind": "api" },
+    { "path": "/v1/schedules", "base": "api", "kind": "api" },
+    { "path": "/v1/schedules/H1?limit=100", "base": "api", "kind": "api" },
+    { "path": "/v1/changes?schedule=H1", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
+  "submission": {
+    "terms": ["India medicines", "Schedule H", "Schedule H1", "CDSCO", "drug schedule", "prescription"],
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": null,
+        "row": {
+          "title": "India Medicine Schedules",
+          "url": "https://india-medicine-schedules-api.vercel.app/docs",
+          "description": "Which Indian drug schedule (H, H1 or X) a medicine is in and the selling rule that follows",
+          "category": "Health",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
+  }
 }

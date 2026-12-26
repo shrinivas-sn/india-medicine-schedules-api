@@ -13,10 +13,11 @@ export function buildLlmsTxt(siteUrl) {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> Free, keyless JSON REST API for annual cargo traffic, turnaround time, pre-berthing detention, and workforce across India's 12 major ports from official MoPSW tables.`,
+    `> ${MANIFEST.one_liner}`,
     '',
     `Base URL: ${siteUrl}`,
     `Attribution: ${ATTRIBUTION}`,
+    'A name that is not listed (404 NOT_LISTED) may still need a prescription. Information only, not legal or medical advice.',
     '',
     '## Endpoints',
     ...API_ENDPOINTS.map((ep) => `- \`${ep.method} ${ep.path}\` — ${ep.summary}`),
@@ -41,7 +42,7 @@ export function buildLlmsTxt(siteUrl) {
 export function buildLlmsFullTxt(siteUrl) {
   const sections = API_ENDPOINTS.map(
     (ep) =>
-      `### ${ep.method} ${ep.path}\n${ep.summary}\nParameters: ${ep.query}\n\n\`\`\`bash\ncurl -s "${siteUrl}${ep.example}"\n\`\`\``,
+      `### ${ep.method} ${ep.path}\n${ep.summary}${ep.note ? ` ${ep.note}` : ''}\nParameters: ${ep.params.map((p) => `${p.name}${p.required ? ' (required)' : ''}: ${p.description}`).join('; ') || 'none'}\n\n\`\`\`bash\ncurl -s "${siteUrl}${ep.example}"\n\`\`\``,
   );
   return [buildLlmsTxt(siteUrl), '## Detailed Reference', ...sections, ''].join('\n\n');
 }
@@ -54,13 +55,13 @@ export function buildOpenApiSpec(siteUrl) {
         summary: ep.summary,
         ...(ep.params?.length
           ? {
-              parameters: ep.params.map((name) => ({ name, in: 'query', required: false, schema: { type: 'string' } })),
+              parameters: ep.params.map((p) => ({ ...p, schema: { type: 'string' } })),
             }
           : {}),
         responses: {
           200: { description: 'Successful JSON envelope `{ success: true, data, meta }`' },
-          400: { description: 'Validation error (`INVALID_PARAM` / `INVALID_RANGE`)' },
-          404: { description: 'Resource or enum value not found' },
+          400: { description: 'Validation error (`MISSING_PARAM` or `INVALID_PARAM`)' },
+          404: { description: 'Name not listed (`NOT_LISTED`) or unknown schedule or status' },
           429: { description: 'Rate limit exceeded (`RATE_LIMITED`)' },
         },
       },
@@ -71,7 +72,7 @@ export function buildOpenApiSpec(siteUrl) {
     info: {
       title: SITE_NAME,
       version: '1.0.0',
-      description: "Keyless REST API over official Ministry of Ports, Shipping and Waterways (MoPSW) major port tables.",
+      description: MANIFEST.one_liner,
       contact: {
         name: IDENTITY.person.name,
         url: `${siteUrl}/about#contact`,

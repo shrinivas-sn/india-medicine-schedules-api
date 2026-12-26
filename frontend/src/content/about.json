@@ -1,0 +1,8 @@
+{
+  "summary": "Why the India Medicine Schedules API exists: Schedule H, H1 and X of the Drugs Rules as JSON, who built it, and how to report issues.",
+  "problem": "The Drugs Rules, 1945 list prescription drugs in Schedules H, H1 and X inside a PDF of more than 600 pages. Later changes are spread over separate Gazette notifications, and some omitted drugs are still printed in the list with only a footnote number.",
+  "whyBuilt": "I built this API so software can ask which schedule a medicine is in today and get the selling rule, the start date and the source with the answer. It is information only, not legal or medical advice.",
+  "audiences": ["Pharmacy and hospital software developers", "Teams that check online medicine orders", "Students of pharmacy and drug regulation"],
+  "howMade": "The lists are read from the CDSCO copy of the Rules and from the Gazette notifications on cdsco.gov.in. A build script checks every name against the text of the PDF and saves the result as JSON.",
+  "updated": "2026-12-26"
+}

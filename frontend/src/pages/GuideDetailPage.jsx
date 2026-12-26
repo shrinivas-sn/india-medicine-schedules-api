@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import CodeSnippet from '../components/CodeSnippet';
+import { longDate } from '../content/format';
 import { GUIDES } from '../content/guidesData';
 import NotFoundPage from './NotFoundPage';
 
@@ -10,22 +11,18 @@ export default function GuideDetailPage({ origin }) {
 
   return (
     <article className="wrap section measure">
-      <p style={{ fontSize: '0.9rem' }}>
-        <Link to="/guides">&larr; All guides</Link>
-      </p>
+      <p><Link to="/guides">All guides</Link></p>
       <h1>{guide.title}</h1>
-      <p className="muted" style={{ fontSize: '0.9rem' }}>Last updated: {guide.modified}</p>
       <p className="lede">{guide.summary}</p>
       {guide.sections.map((s) => (
-        <section key={s.heading} style={{ marginTop: '1.35rem' }}>
+        <section key={s.heading} className="guide-section">
           <h2>{s.heading}</h2>
-          <p>{s.body}</p>
+          {s.list && <ul className="plain">{s.list.map((item) => <li key={item}>{item}</li>)}</ul>}
+          {s.body.map((p) => <p key={p}>{p}</p>)}
+          {s.code && <CodeSnippet label="Request" text={`curl "${origin}${s.code}"`} />}
         </section>
       ))}
-      <section style={{ marginTop: '1.35rem' }}>
-        <h2>Try this query</h2>
-        <CodeSnippet label="curl" text={`curl "${origin}${guide.sample}"`} />
-      </section>
+      <p className="muted">{`Updated ${longDate(guide.modified)}. Information only, not legal or medical advice.`}</p>
     </article>
   );
 }

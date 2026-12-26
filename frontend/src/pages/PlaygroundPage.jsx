@@ -2,147 +2,88 @@ import { useState } from 'react';
 import CodeSnippet from '../components/CodeSnippet';
 import CustomSelect from '../components/CustomSelect';
 import JsonViewer from '../components/JsonViewer';
-import snapshot from '../generated/snapshot.json';
 
+const ANY = { value: '', label: 'Any' };
+const SCHEDULES = ['H', 'H1', 'X'].map((id) => ({ value: id, label: id }));
+const STATUSES = [['in_force', 'In force'], ['not_yet_in_force', 'Not yet in force'], ['omitted', 'Omitted']].map(([value, label]) => ({ value, label }));
+const KINDS = [
+  { value: 'medicine', label: 'One medicine' },
+  { value: 'search', label: 'Search names' },
+  { value: 'schedule', label: 'One schedule' },
+  { value: 'changes', label: 'Changes' },
+];
 const PRESETS = [
-  ['Ranking 2024-25', '/v1/ranking?year=2024-25'],
-  ['Paradip 2020-25', '/v1/traffic?port=paradip&from=2020&to=2025'],
-  ['Kandla alias', '/v1/traffic?port=kandla&from=2022&to=2025'],
-  ['Latest all ports', '/v1/traffic/latest'],
-  ['Turnaround Kolkata', '/v1/turnaround?port=kolkata&from=2015'],
-  ['Pre-berthing all', '/v1/pre-berthing?port=all-ports'],
-  ['Employment 2020', '/v1/employment?year=2020'],
+  ['Moved from H to H1', '/v1/medicines/oxytocin'],
+  ['Usual spelling', '/v1/medicines/tobramycin'],
+  ['Not listed by name', '/v1/medicines/amoxicillin'],
+  ['Schedule X', '/v1/schedules/X'],
+  ['Not yet in force', '/v1/changes?status=not_yet_in_force'],
 ];
 
-const PORT_OPTIONS = [
-  { value: '', label: 'All ports' },
-  ...snapshot.ports.map((p) => ({ value: p.slug, label: `${p.short_name} (${p.coast})` })),
-];
+function buildPath({ kind, text, schedule, status }) {
+  const params = new URLSearchParams();
+  if (kind === 'medicine') return `/v1/medicines/${encodeURIComponent(text.trim())}`;
+  if (kind === 'search') params.set('q', text.trim());
+  if (kind !== 'schedule' && schedule) params.set('schedule', schedule);
+  if (kind !== 'changes' && status) params.set('status', status);
+  const base = { search: '/v1/medicines', schedule: `/v1/schedules/${schedule || 'H'}`, changes: '/v1/changes' }[kind];
+  return params.size ? `${base}?${params}` : base;
+}
 
 export default function PlaygroundPage({ origin }) {
-  const [endpoint, setEndpoint] = useState('/v1/ranking');
-  const [port, setPort] = useState('paradip');
-  const [year, setYear] = useState('2024-25');
-  const [fromYear, setFromYear] = useState('2020');
-  const [toYear, setToYear] = useState('2025');
+  const [form, setForm] = useState({ kind: 'medicine', text: 'Codeine', schedule: '', status: '' });
   const [loading, setLoading] = useState(false);
-  const [error, setError] = useState(null);
-  const [response, setResponse] = useState(null);
-  const [lastPath, setLastPath] = useState('/v1/ranking?year=2024-25');
+  const [answer, setAnswer] = useState(null);
+  const set = (key) => (value) => setForm((f) => ({ ...f, [key]: value }));
+  const path = buildPath(form);
+  const needsText = form.kind === 'medicine' || form.kind === 'search';
 
-  function buildPath() {
-    const params = new URLSearchParams();
-    if (endpoint === '/v1/ranking') {
-      if (year) params.set('year', year);
-    } else if (endpoint === '/v1/traffic' || endpoint === '/v1/turnaround' || endpoint === '/v1/pre-berthing') {
-      if (port) params.set('port', port);
-      if (fromYear) params.set('from', fromYear);
-      if (toYear) params.set('to', toYear);
-    } else if (endpoint === '/v1/employment') {
-      if (port) params.set('port', port);
-      if (year) params.set('year', year.slice(0, 4));
-    }
-    const qs = params.toString();
-    return qs ? `${endpoint}?${qs}` : endpoint;
-  }
-
-  async function runQuery(path) {
+  async function send(target) {
     setLoading(true);
-    setError(null);
-    setLastPath(path);
     try {
-      const res = await fetch(path, { headers: { Accept: 'application/json' } });
-      const data = await res.json();
-      setResponse(data);
-      if (!res.ok) setError(`HTTP ${res.status}: ${data?.error?.message || 'Request failed'}`);
-    } catch (err) {
-      setError(`Network error: ${err.message}`);
-      setResponse(null);
+      const res = await fetch(target, { headers: { Accept: 'application/json' } });
+      setAnswer({ path: target, status: res.status, body: await res.json() });
+    } catch {
+      setAnswer({ path: target, failed: true });
     } finally {
       setLoading(false);
     }
   }
 
-  const currentPath = buildPath();
-
   return (
     <div className="wrap section">
-      <div className="measure">
-        <h1>API playground</h1>
-        <p>Run real GET requests against this deployment and inspect the JSON envelope returned by the backend.</p>
-      </div>
+      <h1>Playground</h1>
+      <p className="measure">Build a request, send it to this API and read the answer.</p>
 
-      <div className="preset-list" aria-label="Quick presets">
-        {PRESETS.map(([label, path]) => (
-          <button
-            key={path}
-            type="button"
-            className="button button--secondary"
-            onClick={() => runQuery(path)}
-            disabled={loading}
-          >
-            {label}
-          </button>
+      <form className="form-grid" onSubmit={(e) => { e.preventDefault(); send(path); }}>
+        <CustomSelect id="pg-kind" label="Request" value={form.kind} onChange={set('kind')} options={KINDS} />
+        {needsText && (
+          <label className="field" htmlFor="pg-text">
+            <span>{form.kind === 'medicine' ? 'Generic name' : 'Part of a name'}</span>
+            <input id="pg-text" value={form.text} maxLength={100} required minLength={2} onChange={(e) => set('text')(e.target.value)} />
+          </label>
+        )}
+        {form.kind !== 'medicine' && (
+          <CustomSelect id="pg-schedule" label="Schedule" value={form.schedule} onChange={set('schedule')} options={form.kind === 'schedule' ? SCHEDULES : [ANY, ...SCHEDULES]} />
+        )}
+        {(form.kind === 'search' || form.kind === 'schedule') && (
+          <CustomSelect id="pg-status" label="Status" value={form.status} onChange={set('status')} options={[ANY, ...STATUSES]} />
+        )}
+        <button type="submit" className="button" disabled={loading}>{loading ? 'Sending' : 'Send'}</button>
+      </form>
+      <CodeSnippet label="Request" text={`curl "${origin}${path}"`} />
+
+      <h2>Examples</h2>
+      <div className="preset-list">
+        {PRESETS.map(([label, target]) => (
+          <button key={target} type="button" className="button button--secondary" disabled={loading} onClick={() => send(target)}>{label}</button>
         ))}
       </div>
 
-      <form
-        className="form-grid"
-        onSubmit={(e) => {
-          e.preventDefault();
-          runQuery(currentPath);
-        }}
-      >
-        <CustomSelect
-          id="pg-endpoint"
-          label="Endpoint"
-          value={endpoint}
-          onChange={setEndpoint}
-          options={[
-            { value: '/v1/ranking', label: '/v1/ranking' },
-            { value: '/v1/traffic', label: '/v1/traffic' },
-            { value: '/v1/traffic/latest', label: '/v1/traffic/latest' },
-            { value: '/v1/ports', label: '/v1/ports' },
-            { value: '/v1/turnaround', label: '/v1/turnaround' },
-            { value: '/v1/pre-berthing', label: '/v1/pre-berthing' },
-            { value: '/v1/employment', label: '/v1/employment' },
-            { value: '/v1/meta', label: '/v1/meta' },
-          ]}
-        />
-
-        {(endpoint === '/v1/traffic' || endpoint === '/v1/turnaround' || endpoint === '/v1/pre-berthing' || endpoint === '/v1/employment') && (
-          <CustomSelect id="pg-port" label="Port" value={port} onChange={setPort} options={PORT_OPTIONS} />
-        )}
-
-        {(endpoint === '/v1/ranking' || endpoint === '/v1/employment') && (
-          <label className="field" htmlFor="pg-year">
-            <span>Year</span>
-            <input id="pg-year" value={year} onChange={(e) => setYear(e.target.value)} placeholder="2024-25" />
-          </label>
-        )}
-
-        {(endpoint === '/v1/traffic' || endpoint === '/v1/turnaround' || endpoint === '/v1/pre-berthing') && (
-          <>
-            <label className="field" htmlFor="pg-from">
-              <span>From year</span>
-              <input id="pg-from" value={fromYear} onChange={(e) => setFromYear(e.target.value)} placeholder="2020" />
-            </label>
-            <label className="field" htmlFor="pg-to">
-              <span>To year</span>
-              <input id="pg-to" value={toYear} onChange={(e) => setToYear(e.target.value)} placeholder="2025" />
-            </label>
-          </>
-        )}
-
-        <button type="submit" className="button" disabled={loading}>
-          {loading ? 'Loading...' : 'Send request'}
-        </button>
-      </form>
-
-      <CodeSnippet label="curl" text={`curl "${origin}${lastPath}"`} />
-
-      {error && <p className="notice notice--error" role="alert">{error}</p>}
-      {response && <JsonViewer label={`Response (${lastPath})`} data={response} />}
+      <div aria-live="polite">
+        {answer?.failed && <p className="notice">The API did not answer. Check your connection and try again.</p>}
+        {answer?.body && <JsonViewer label={`${answer.status} ${answer.path}`} data={answer.body} />}
+      </div>
     </div>
   );
 }

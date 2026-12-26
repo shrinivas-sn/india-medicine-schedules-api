@@ -40,7 +40,7 @@ export default function AboutPage() {
           <p>
             {'Source: '}
             <a href={project.sourceUrl} target="_blank" rel="noopener noreferrer">{project.sourceName}</a>
-            {project.sourceLicense ? ` — ${project.sourceLicense}` : ''}
+            {project.sourceLicense ? `. ${project.sourceLicense}.` : ''}
           </p>
           {Array.isArray(project.notProvided) && project.notProvided.length > 0 && (
             <>
@@ -98,12 +98,12 @@ export default function AboutPage() {
               {selected.fields.map((f) => <li key={f}>{f}</li>)}
             </ul>
             <div className="about-actions">
-              <a href={mailHref} className="button">{`Compose email — ${contact.primaryEmail}`}</a>
+              <a href={mailHref} className="button">{`Email ${contact.primaryEmail}`}</a>
               <a href={`${project.repo}/issues/new`} target="_blank" rel="noopener noreferrer" className="button button--secondary">
                 Open GitHub issue
               </a>
             </div>
-            <p className="muted" style={{ marginTop: '0.75rem', marginBottom: 0, fontSize: '0.875rem' }}>
+            <p className="muted">
               {'Backup email: '}
               <a href={`mailto:${contact.secondaryEmail}`}>{contact.secondaryEmail}</a>
             </p>
@@ -116,7 +116,7 @@ export default function AboutPage() {
             <ul className="plain">
               {portfolio.map((p) => (
                 <li key={p.portal}>
-                  <a href={p.portal}>{p.name}</a> — {p.oneLiner}
+                  <a href={p.portal}>{p.name}</a>: {p.oneLiner}
                 </li>
               ))}
             </ul>

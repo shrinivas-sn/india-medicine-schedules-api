@@ -1,4 +1,5 @@
-export default function StatusBadge({ tone = 'ok', children }) {
-  const cls = tone === 'warn' ? 'badge badge--warn' : tone === 'muted' ? 'badge badge--muted' : 'badge badge--ok';
-  return <span className={cls}>{children}</span>;
+import { STATUS_TEXT } from '../content/format';
+
+export default function StatusBadge({ status }) {
+  return <span className={`status status--${status}`}>{STATUS_TEXT[status] ?? status}</span>;
 }

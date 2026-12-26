@@ -14,7 +14,7 @@ export default function Header() {
     <header className="site-header">
       <div className="wrap site-header__row">
         <NavLink to="/" className="brand">
-          <span className="brand-dot" aria-hidden="true" />
+          <span className="brand-mark" aria-hidden="true">Rx</span>
           India Medicine Schedules API
         </NavLink>
         <nav aria-label="Primary">

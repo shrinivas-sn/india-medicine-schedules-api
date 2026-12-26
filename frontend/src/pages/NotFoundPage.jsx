@@ -4,10 +4,8 @@ export default function NotFoundPage() {
   return (
     <div className="wrap section measure">
       <h1>Page not found</h1>
-      <p>That URL does not exist on India Medicine Schedules API.</p>
-      <p>
-        <Link to="/" className="button">Return home</Link>
-      </p>
+      <p>This page does not exist.</p>
+      <p><Link to="/" className="button">Look up a medicine</Link></p>
     </div>
   );
 }
