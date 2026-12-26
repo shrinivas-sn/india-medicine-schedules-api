@@ -27,7 +27,7 @@ export const GUIDES = [
         heading: 'When the name is not listed',
         body: [
           'A name that is not listed answers 404 with the code NOT_LISTED. Do not show this as "no prescription needed". Schedule H also has group entries such as Antibiotics and Corticosteroids. Amoxicillin has no line of its own, and the group entry Antibiotics is what covers it.',
-          'The error therefore returns group_entries and closest_names. Show both, and let a pharmacist decide.',
+          'The error therefore returns every group entry in group_entries: a medicine in one of these groups is covered even when its own name is absent. Names in closest_names are different medicines with a similar spelling. Use them only to catch a typing mistake, and let a pharmacist decide.',
         ],
       },
     ],

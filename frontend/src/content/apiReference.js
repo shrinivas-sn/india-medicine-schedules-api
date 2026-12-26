@@ -10,7 +10,7 @@ export const API_ENDPOINTS = [
     summary: 'Look up one medicine. Returns the schedules it is in today, the selling and label rules, every past and future entry with dates, and draft changes.',
     params: [{ name: 'name', in: 'path', required: true, description: 'Generic name, with or without the salt. Brand names are not covered.' }],
     example: '/v1/medicines/alprazolam',
-    note: 'A name that is not listed answers 404 NOT_LISTED with close names and the group entries that may still cover it. It never means that no prescription is needed.',
+    note: 'A name that is not listed answers 404 NOT_LISTED with the group entries that may still cover it, and different medicines with a similar spelling. It never means that no prescription is needed.',
   },
   {
     id: 'medicines',
@@ -68,7 +68,7 @@ export const API_ENDPOINTS = [
 export const ERROR_CODES = [
   ['400', 'MISSING_PARAM', 'Search was called without q.'],
   ['400', 'INVALID_PARAM', 'A value is too short, too long, repeated, not a whole number, or out of range.'],
-  ['404', 'NOT_LISTED', 'The name is not listed here. The answer carries close names, group entries and a warning.'],
+  ['404', 'NOT_LISTED', 'The name is not listed here. The answer carries group entries, different medicines with a similar spelling, and a warning.'],
   ['404', 'UNKNOWN_SCHEDULE', 'The schedule is not H, H1 or X. The answer lists the valid values.'],
   ['404', 'UNKNOWN_STATUS', 'The status is not known. The answer lists the valid values.'],
   ['404', 'NOT_FOUND', 'No such endpoint.'],

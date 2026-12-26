@@ -13,3 +13,7 @@
 | 26/12/2026 | Look: the printed medicine pack. White board, black ink, one red used for the warning box of rule 97 and the main button. Atkinson Hyperlegible, made for easy reading, with JetBrains Mono for code. | The subject is the label on a prescription pack; it shares no colour, font or layout with the reference. |
 | 26/12/2026 | The home page is a look-up form, not a numbers strip. | It is the one question people have. |
 | 26/12/2026 | Salt and ester words are ignored when matching, and the answer says when the printed form differs. | The Rules list "Cefixime"; pack labels say "Cefixime trihydrate". |
+| 26/12/2026 | Every H, H1 and X name was compared with its usual INN, BAN or USAN name; certain ones are in `ingest/spellings.json`, eight uncertain ones are under `unsettled` and say so in the answer. | "Econozole" and others made a listed drug look unlisted. |
+| 26/12/2026 | Hydroquinone and steroids (Schedule H, Note 4) and stereoisomers (Schedule X, Note 1) are kept in `data/note_terms.json` with kind `note`. | They are named only in a note and have no serial. |
+| 26/12/2026 | Drugs are not assigned to a group entry by us. Every empty answer lists all group entries instead. | No source we opened says which drugs belong to each group. |
+| 26/12/2026 | Close names allow 1 changed letter in short names and 2 in names of 8 letters or more, and are called different medicines. | Paracetamol offered Piracetam. |

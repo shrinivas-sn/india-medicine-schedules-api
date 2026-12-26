@@ -43,7 +43,7 @@
     ],
     "label": { "rule": "97(1)(d)", "symbol": "XRx", "symbol_colour": "red", "text": "SCHEDULE X PRESCRIPTION DRUG - WARNING. To be sold by retail on the prescription of a Registered Medical Practitioner only.", "ndps_note": null, "proof": "SCHEDULE X PRESCRIPTION DRUG" },
     "notes": [
-      { "note": 1, "text": "Any stereoisomeric form of the substance specified in this Schedule, any salt of the substance and preparation containing such substances are also covered by this Schedule.", "from": null, "by": null, "page": 583 },
+      { "note": 1, "text": "Any stereoisometric [stereoisomeric] form of the substance specified in this Schedule, any salt of the substance and preparation containing such substances are also covered by this Schedule.", "from": null, "by": null, "page": 583 },
       { "note": 2, "text": "Preparations containing the above substances are also covered by this Schedule. Provided, however, preparations containing Meprobamate in combination with other drugs may be exempted by the Licensing Authority specified in clause (b) of rule 21, from the provisions of this Schedule, if satisfactory evidence is adduced that these preparations are not liable to be misused.", "from": null, "by": null, "page": 583 }
     ]
   }

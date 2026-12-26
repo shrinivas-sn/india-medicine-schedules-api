@@ -104,23 +104,43 @@ for (const n of notices) {
 
 // Our additions, kept apart from the printed text.
 const spell = readJson('spellings.json');
-const CLASS_IDS = ['h-31', 'h-32', 'h-35', 'h-134', 'h-137', 'h-178', 'h-219', 'h-236', 'h-251', 'h-260', 'h-264', 'h-346', 'h-387', 'h-388', 'h-397', 'h-404', 'h-428', 'h1-52'];
+const CLASS_IDS = ['h-31', 'h-32', 'h-35', 'h-50', 'h-134', 'h-137', 'h-178', 'h-219', 'h-236', 'h-251', 'h-260', 'h-264', 'h-346', 'h-387', 'h-388', 'h-397', 'h-404', 'h-428', 'h1-52'];
 const CONTRACEPTIVE = 'Not covered by Schedule H when it is one of the contraceptive tablets listed at serial 15 of Schedule K (Note 6, G.S.R. 135(E)).';
 const NOTES = {
+  'h-50': 'Note 2 of Schedule H also covers the salts, esters and derivatives of this substance.',
+  'x-6': 'Combinations that the Licensing Authority exempts from Schedule X are covered by Schedule H (Schedule H, Note 1).',
   'h-101': CONTRACEPTIVE, 'h-142': CONTRACEPTIVE, 'h-186': CONTRACEPTIVE,
   'h-107': 'The 2016 copy prints no name for this omitted entry.', 'h-269': 'The 2016 copy prints no name for this omitted entry.',
   'h-145': 'The 2016 copy prints no name here and credits G.S.R. 588(E), but that notification does not list this entry.',
   'x-12': 'The 2016 copy prints no name for this omitted entry.', 'x-13': 'The 2016 copy prints no name for this omitted entry.',
 };
-for (const id of [...Object.keys(spell.corrected), ...Object.keys(spell.other_names), ...CLASS_IDS]) must(byId.has(id) || entries.some((e) => e.id === id), `Unknown entry ${id}`);
+for (const id of [...Object.keys(spell.corrected), ...Object.keys(spell.other_names), ...Object.keys(spell.unsettled), ...CLASS_IDS]) must(byId.has(id) || entries.some((e) => e.id === id), `Unknown entry ${id}`);
 const out = entries.map((e) => ({
   id: e.id, schedule: e.schedule, serial: e.serial, printed_name: e.printed_name,
   usual_spelling: spell.corrected[e.id] ?? null, other_names: spell.other_names[e.id] ?? [],
   kind: CLASS_IDS.includes(e.id) ? 'group' : 'substance',
   in_force_from: e.in_force_from, in_force_from_note: e.in_force_from_note, omitted_from: e.omitted_from, omitted_by: e.omitted_by, omitted_by_id: e.omitted_by_id,
-  added_by: e.added_by, added_by_id: e.added_by_id, note: NOTES[e.id] ?? null, source: e.source,
+  added_by: e.added_by, added_by_id: e.added_by_id, note: NOTES[e.id] ?? (spell.unsettled[e.id] ? `Name not settled by us: ${spell.unsettled[e.id]}` : null), source: e.source,
 }));
 must(new Set(out.map((e) => e.id)).size === out.length, 'Duplicate entry id');
+
+// Medicines and forms that only a note names. They have no serial, so they are kept apart from the entries.
+const noticeById = new Map(notices.map((n) => [n.id, n]));
+const fromNotice = (id) => {
+  const n = noticeById.get(id);
+  return { in_force_from: n.in_force_from, added_by: n.number, added_by_id: n.id, source: { document: `${n.number}, ${n.date.split('-').reverse().join('/')}`, page: null, url: noticeUrl(n.num_id) } };
+};
+const xNote = readJson('rules.json').X.notes[0];
+must(squash(pages[xNote.page - 1]).includes(squash('Any stereoisometric form of the substance specified in this Schedule')), 'Schedule X Note 1 not found');
+const noteTerms = [
+  { id: 'h-note-4-hydroquinone', schedule: 'H', printed_name: 'Hydroquinone', other_names: ['Topical hydroquinone', 'Hydroquinone cream'], ...fromNotice('gsr-186e-2019'),
+    note: 'Named in Note 4 of Schedule H, not in the list: salts, esters, derivatives and preparations containing Hydroquinone for topical or external use are covered.' },
+  { id: 'h-note-4-steroids', schedule: 'H', printed_name: 'Steroids for topical or external use', other_names: ['Steroids', 'Steroid', 'Topical steroids', 'Steroid creams'], ...fromNotice('gsr-408e-2018'),
+    note: 'Named in Note 4 of Schedule H, not in the list: salts, esters, derivatives and preparations containing steroids for topical or external use are covered.' },
+  { id: 'x-note-1', schedule: 'X', printed_name: 'Any stereoisomeric form or salt of a Schedule X substance, and preparations containing it', other_names: [],
+    in_force_from: '1982-06-22', added_by: 'Schedule X, Note 1', added_by_id: null, source: { document: RULES_DOC, page: xNote.page, url: RULES_URL },
+    in_force_from_note: 'Date of G.S.R. 462(E), which inserted Schedule X. The note may be later.', note: 'From Note 1 of Schedule X.' },
+].map((t) => ({ serial: null, usual_spelling: null, kind: 'note', in_force_from_note: null, omitted_from: null, omitted_by: null, omitted_by_id: null, ...t }));
 
 const changes = notices.map(({ num_id, file, proof, scan, add, omit, ...n }) => ({
   ...n, in_force_note: n.in_force_note ?? null,
@@ -167,5 +187,5 @@ const meta = {
 };
 
 mkdirSync(DATA, { recursive: true });
-for (const [name, value] of Object.entries({ entries: out, changes, schedules, meta })) writeFileSync(path.join(DATA, `${name}.json`), `${JSON.stringify(value, null, 1)}\n`);
+for (const [name, value] of Object.entries({ entries: out, note_terms: noteTerms, changes, schedules, meta })) writeFileSync(path.join(DATA, `${name}.json`), `${JSON.stringify(value, null, 1)}\n`);
 console.log(JSON.stringify(meta.counts));

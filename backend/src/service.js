@@ -20,6 +20,16 @@ const RELATED_ORDERS = {
     url: 'https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NjMyNw==',
   },
 };
+// Schedule H, Note 6 names these through serial 15 of Schedule K, page 414 of the 2016 copy.
+const CONTRACEPTIVE_NOTE = {
+  number: 'G.S.R. 135(E)', date: '2026-02-16',
+  says: 'Contraceptive tablets with the exact composition printed at serial 15 of Schedule K, for example Levonorgestrel 0.15 mg with Ethinyloestradiol 0.03 mg, are not covered by Schedule H (Note 6). Any other preparation may be covered by the group entry for progestational substances.',
+  url: 'https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=MTM4Nzc=',
+};
+for (const name of ['levonorgestrel', 'norgestrel', 'dlnorgestrel', 'contraceptive', 'contraceptives', 'oralcontraceptive', 'oralcontraceptives']) RELATED_ORDERS[name] = CONTRACEPTIVE_NOTE;
+
+const GROUPS_NOTE = 'A medicine that belongs to one of these groups is covered even when its own name is absent.';
+const SIMILAR_NOTE = 'These are different medicines with a similar spelling. Use one only if you mistyped its name.';
 
 class ApiError extends Error {
   constructor(status, code, message, extra = {}) {
@@ -69,12 +79,13 @@ const dateInIndia = (now) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/
 function createService(options = {}) {
   const dataDir = options.dataDir ?? DEFAULT_DATA_DIR;
   const read = (name) => JSON.parse(fs.readFileSync(path.join(dataDir, `${name}.json`), 'utf8'));
-  const [entries, changes, schedules, meta] = ['entries', 'changes', 'schedules', 'meta'].map(read);
+  const [entries, noteTerms, changes, schedules, meta] = ['entries', 'note_terms', 'changes', 'schedules', 'meta'].map(read);
   const today = () => dateInIndia(options.now ? options.now() : new Date());
 
   const allNames = (e) => [e.printed_name, e.usual_spelling, ...e.other_names].filter(Boolean);
-  const index = entries.filter((e) => e.printed_name).map((entry) => {
-    const names = allNames(entry);
+  const index = [...entries.filter((e) => e.printed_name), ...noteTerms].map((entry) => {
+    const own = allNames(entry);
+    const names = entry.kind === 'substance' ? own : [...own, ...own.map((n) => n.replace(/s$/, ''))]; // "estrogen" finds "Estrogens"
     return { entry, exact: names.map(compact), base: names.map(baseName), text: names.map(normalise) };
   });
 
@@ -89,6 +100,13 @@ function createService(options = {}) {
     omitted_from: e.omitted_from, omitted_by: e.omitted_by, added_by: e.added_by, note: e.note, source: e.source,
   });
   const caution = (date) => ({ as_of: date, checked_on: meta.checked_on, completeness: meta.completeness, disclaimer: meta.disclaimer });
+
+  const groupsNow = (date) => ({
+    group_entries: [...entries.filter((e) => e.kind === 'group'), ...noteTerms]
+      .filter((e) => statusOf(e, date) === 'in_force')
+      .map((e) => ({ id: e.id, schedule: e.schedule, name: e.usual_spelling ?? e.printed_name })),
+    group_entries_note: GROUPS_NOTE,
+  });
 
   function parseSchedule(raw) {
     const s = scalar(raw, 'schedule');
@@ -112,9 +130,10 @@ function createService(options = {}) {
 
   function closest(text) {
     const q = compact(text);
+    const limit = q.length < 5 ? 0 : q.length < 8 ? 1 : 2; // more than this is another medicine, not a typing slip
     return index
       .map(({ entry, exact, base }) => ({ entry, d: Math.min(...[...exact, ...base].map((n) => distance(q, n))) }))
-      .filter(({ d }) => d <= Math.max(2, Math.floor(q.length / 3)))
+      .filter(({ d }) => d <= limit)
       .sort((a, b) => a.d - b.d || a.entry.id.localeCompare(b.entry.id))
       .map(({ entry }) => entry.usual_spelling ?? entry.printed_name)
       .filter((name, i, list) => list.indexOf(name) === i)
@@ -134,13 +153,22 @@ function createService(options = {}) {
       const status = parseStatus(query.status, STATUSES);
       const date = today();
       const tight = needle.replace(/ /g, '');
-      const rows = index
-        .filter(({ text, exact }) => text.some((t) => t.includes(needle)) || exact.some((t) => t.includes(tight)))
-        .map(({ entry }) => view(entry, date))
+      const wantedBase = baseName(q);
+      const found = index
+        .filter(({ text, exact, base }) => text.some((t) => t.includes(needle)) || exact.some((t) => t.includes(tight)) || base.includes(wantedBase))
+        .map(({ entry }) => view(entry, date));
+      const rows = found
         .filter((r) => (!schedule || r.schedule === schedule) && (!status || r.status === status))
         .sort((a, b) => Number(normalise(b.name).startsWith(needle)) - Number(normalise(a.name).startsWith(needle)) || a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
       const result = page(rows, query);
-      const extra = rows.length ? {} : { note: `No name containing "${q}" is listed here. That does not mean it can be sold without a prescription.` };
+      const order = RELATED_ORDERS[wantedBase];
+      const extra = rows.length ? {} : {
+        note: found.length
+          ? `"${q}" matches ${found.length} name(s) without these filters, but none with them.`
+          : `No name containing "${q}" is listed here. That does not mean it can be sold without a prescription. ${GROUPS_NOTE.replace('these groups', 'the groups in group_entries')}`,
+        ...groupsNow(date),
+        ...(order && { related_order: order }),
+      };
       return { data: result.rows, meta: { count: result.rows.length, ...result.meta, q, ...(schedule && { schedule }), ...(status && { status }), ...extra, ...caution(date) } };
     },
 
@@ -153,11 +181,13 @@ function createService(options = {}) {
       const hits = index.filter(({ exact, base }) => exact.includes(wanted) || base.includes(wantedBase));
       if (hits.length === 0) {
         const order = RELATED_ORDERS[wantedBase];
+        const similar = closest(name);
         throw new ApiError(404, 'NOT_LISTED',
-          `"${name}" is not listed here by name in Schedule H, H1 or X. This does not mean it can be sold without a prescription: it may fall under a group entry, be listed under another name, or be covered by another rule.`,
+          `"${name}" is not listed here by name in Schedule H, H1 or X. This does not mean it can be sold without a prescription: it may be listed under another name or be covered by another rule. Schedules H, H1 and X also have group entries such as Antibiotics and Corticosteroids, and a medicine in one of these groups is covered even when its own name is absent.${similar.length ? ' The close names are different medicines with a similar spelling.' : ''}`,
           {
-            closest_names: closest(name),
-            group_entries: entries.filter((e) => e.kind === 'group' && statusOf(e, date) === 'in_force').map((e) => ({ id: e.id, schedule: e.schedule, name: e.usual_spelling ?? e.printed_name })),
+            closest_names: similar,
+            ...(similar.length && { closest_names_note: SIMILAR_NOTE }),
+            ...groupsNow(date),
             ...(order && { related_order: order }),
             ...caution(date),
           });
@@ -173,6 +203,7 @@ function createService(options = {}) {
           rules_now: schedules.filter((s) => current.includes(s.id)).map(({ id, title, summary, label, notes }) => ({ schedule: id, title, summary, label, notes })),
           entries: rows,
           proposed_changes: proposed.map(({ id, number, date: on, summary, url }) => ({ id, number, date: on, summary, url })),
+          ...(current.length === 0 && groupsNow(date)),
           read_with_care: [
             ...(live.length && live.every((r) => r.match !== 'exact') ? ['The Schedule prints a different salt or form of this name. Check that it is the same substance.'] : []),
             ...(current.length ? ['The notes of the Schedule decide which salts and preparations are covered, for example skin creams.'] : ['No entry is in force for this name today. This does not mean it can be sold without a prescription.']),

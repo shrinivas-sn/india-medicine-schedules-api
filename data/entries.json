@@ -159,7 +159,9 @@
   "serial": 8,
   "printed_name": "Actilyse",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Alteplase"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -229,7 +231,8 @@
   "usual_spelling": null,
   "other_names": [
    "ACTH",
-   "Corticotropin"
+   "Corticotropin",
+   "Adrenocorticotropic hormone"
   ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -298,7 +301,9 @@
   "serial": 14,
   "printed_name": "Alphachymotrypsin",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Chymotrypsin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -497,7 +502,8 @@
   "printed_name": "Amino salicylic acid",
   "usual_spelling": null,
   "other_names": [
-   "Aminosalicylic acid"
+   "Aminosalicylic acid",
+   "Para-aminosalicylic acid"
   ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -630,7 +636,9 @@
   "serial": 29,
   "printed_name": "Amrinonelactate",
   "usual_spelling": "Amrinone lactate",
-  "other_names": [],
+  "other_names": [
+   "Inamrinone"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -653,7 +661,8 @@
   "printed_name": "Analgin",
   "usual_spelling": null,
   "other_names": [
-   "Metamizole"
+   "Metamizole",
+   "Dipyrone"
   ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -676,7 +685,15 @@
   "serial": 31,
   "printed_name": "Androgenic anabolic, oestrogenic & progestational substances",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Androgens",
+   "Anabolic steroids",
+   "Oestrogens",
+   "Estrogens",
+   "Progestogens",
+   "Progestins",
+   "Sex hormones"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -698,7 +715,9 @@
   "serial": 32,
   "printed_name": "Antibiotics",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Antibiotic"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -764,7 +783,11 @@
   "serial": 35,
   "printed_name": "Organic compound of arsenic",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Arsenic",
+   "Arsenic compounds",
+   "Organic arsenic compounds"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -786,7 +809,9 @@
   "serial": 36,
   "printed_name": "Arteether",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Artemotil"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -852,7 +877,9 @@
   "serial": 39,
   "printed_name": "Articaine hydrochloride",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Carticaine"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -1096,8 +1123,11 @@
   "serial": 50,
   "printed_name": "Barbituric acid",
   "usual_spelling": null,
-  "other_names": [],
-  "kind": "substance",
+  "other_names": [
+   "Barbiturates",
+   "Barbiturate"
+  ],
+  "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
   "omitted_from": null,
@@ -1105,7 +1135,7 @@
   "omitted_by_id": null,
   "added_by": "G.S.R. 160(E) of 16/03/2006",
   "added_by_id": null,
-  "note": null,
+  "note": "Note 2 of Schedule H also covers the salts, esters and derivatives of this substance.",
   "source": {
    "document": "CDSCO copy of the Drugs Rules 1945, amended to 31/12/2016",
    "page": 401,
@@ -1228,7 +1258,9 @@
   "serial": 56,
   "printed_name": "Bethanidine sulphate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Betanidine"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -1384,7 +1416,9 @@
   "serial": 63,
   "printed_name": "Biphenyl acetic acid",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Felbinac"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -1538,7 +1572,9 @@
   "serial": 70,
   "printed_name": "Bulaquine",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Elubaquine"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -1582,7 +1618,9 @@
   "serial": 72,
   "printed_name": "Bupropion",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Amfebutamone"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -1802,7 +1840,9 @@
   "serial": 82,
   "printed_name": "Carbocisteine",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Carbocysteine"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -1958,7 +1998,7 @@
   "schedule": "H",
   "serial": 89,
   "printed_name": "Cefadroxyl",
-  "usual_spelling": null,
+  "usual_spelling": "Cefadroxil",
   "other_names": [],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -2003,7 +2043,9 @@
   "serial": 91,
   "printed_name": "Cefazolin sodium",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Cephazolin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -2247,7 +2289,9 @@
   "serial": 102,
   "printed_name": "Centbutindole",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Biriperone"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -2577,7 +2621,10 @@
   "serial": 117,
   "printed_name": "Clavulanic acid",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Clavulanate",
+   "Clavulanate potassium"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -2951,7 +2998,11 @@
   "serial": 134,
   "printed_name": "Corticosteroids",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Corticosteroid",
+   "Steroid",
+   "Steroids"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -2974,7 +3025,9 @@
   "printed_name": "Cotrimoxazole",
   "usual_spelling": null,
   "other_names": [
-   "Co-trimoxazole"
+   "Co-trimoxazole",
+   "Trimethoprim and sulfamethoxazole",
+   "Sulfamethoxazole and trimethoprim"
   ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -3020,7 +3073,8 @@
   "printed_name": "Cyclosporins",
   "usual_spelling": "Cyclosporine",
   "other_names": [
-   "Ciclosporin"
+   "Ciclosporin",
+   "Cyclosporin"
   ],
   "kind": "group",
   "in_force_from": "2006-03-16",
@@ -3130,7 +3184,7 @@
   "schedule": "H",
   "serial": 142,
   "printed_name": "Desogestrol",
-  "usual_spelling": null,
+  "usual_spelling": "Desogestrel",
   "other_names": [],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -3219,7 +3273,9 @@
   "serial": 146,
   "printed_name": "Dextropropoxyphene",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Propoxyphene"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -3311,7 +3367,9 @@
   "serial": 150,
   "printed_name": "Dicyclomin hydrochloride",
   "usual_spelling": "Dicyclomine hydrochloride",
-  "other_names": [],
+  "other_names": [
+   "Dicycloverine"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -3421,7 +3479,9 @@
   "serial": 155,
   "printed_name": "Dinoprostone",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Prostaglandin E2"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -3487,7 +3547,9 @@
   "serial": 158,
   "printed_name": "Di-sodiumpamidronate",
   "usual_spelling": "Disodium pamidronate",
-  "other_names": [],
+  "other_names": [
+   "Pamidronic acid"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -3619,7 +3681,9 @@
   "serial": 164,
   "printed_name": "Dothiepin hydrochloride",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Dosulepin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -3774,7 +3838,7 @@
   "schedule": "H",
   "serial": 171,
   "printed_name": "Econozole",
-  "usual_spelling": null,
+  "usual_spelling": "Econazole",
   "other_names": [],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -3931,7 +3995,9 @@
   "serial": 178,
   "printed_name": "Ergot, alkaloids of whether hydrogenated or not, their homologoues, salts",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Ergot alkaloids"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -3975,7 +4041,9 @@
   "serial": 180,
   "printed_name": "Estradiol succinate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Oestradiol"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -4155,7 +4223,9 @@
   "serial": 188,
   "printed_name": "Etidronate disodium",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Etidronic acid"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -4420,7 +4490,8 @@
   "printed_name": "5-fluorouracil",
   "usual_spelling": null,
   "other_names": [
-   "Fluorouracil"
+   "Fluorouracil",
+   "5-FU"
   ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -4713,7 +4784,9 @@
   "serial": 213,
   "printed_name": "Fosfestril sodium",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Diethylstilbestrol diphosphate"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -4999,7 +5072,9 @@
   "serial": 226,
   "printed_name": "Genodeoxycholic acid",
   "usual_spelling": "Chenodeoxycholic acid",
-  "other_names": [],
+  "other_names": [
+   "Chenodiol"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -5087,7 +5162,10 @@
   "serial": 230,
   "printed_name": "Glycopyrrolate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Glycopyrronium bromide",
+   "Glycopyrronium"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -5109,7 +5187,9 @@
   "serial": 231,
   "printed_name": "Glydiazinamide",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Glipizide"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -5197,7 +5277,9 @@
   "serial": 235,
   "printed_name": "Gugulipid",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Guggulipid"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -5219,7 +5301,10 @@
   "serial": 236,
   "printed_name": "Halogenated hydroxyquinolines",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Hydroxyquinolines",
+   "Halogenated hydroxyquinoline"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -5530,7 +5615,8 @@
   "printed_name": "Insulin human",
   "usual_spelling": null,
   "other_names": [
-   "Insulin"
+   "Insulin",
+   "Human insulin"
   ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -5553,7 +5639,12 @@
   "serial": 251,
   "printed_name": "Interferon",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Interferons",
+   "Interferon alfa",
+   "Interferon beta",
+   "Interferon gamma"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -5575,7 +5666,9 @@
   "serial": 252,
   "printed_name": "Intravenous fat emulsion",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Lipid emulsion"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -5751,7 +5844,11 @@
   "serial": 260,
   "printed_name": "Iron preparation for parenteral use",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Iron injection",
+   "Injectable iron",
+   "Parenteral iron"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -5794,7 +5891,7 @@
   "schedule": "H",
   "serial": 262,
   "printed_name": "Isocarboxside",
-  "usual_spelling": null,
+  "usual_spelling": "Isocarboxazid",
   "other_names": [],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -5838,9 +5935,10 @@
   "schedule": "H",
   "serial": 264,
   "printed_name": "Isonicotnic acid hydrazine and other-hydragine derivatives of isonicotinic acid",
-  "usual_spelling": null,
+  "usual_spelling": "Isonicotinic acid hydrazine and other hydrazine derivatives of isonicotinic acid",
   "other_names": [
-   "Isoniazid"
+   "Isoniazid",
+   "Isonicotinic acid hydrazide"
   ],
   "kind": "group",
   "in_force_from": "2006-03-16",
@@ -6219,7 +6317,9 @@
   "serial": 281,
   "printed_name": "Leuprolide acetate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Leuprorelin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -6948,7 +7048,9 @@
   "serial": 314,
   "printed_name": "Methicillin sodium",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Meticillin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -7344,7 +7446,9 @@
   "serial": 332,
   "printed_name": "Mitoxantrone hydrochloride",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Mitozantrone"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -7454,7 +7558,9 @@
   "serial": 337,
   "printed_name": "Morphazinamide hydrochloride",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Morinamide"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -7520,7 +7626,9 @@
   "serial": 340,
   "printed_name": "Mycophenolate mofetil",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Mycophenolic acid"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -7653,7 +7761,9 @@
   "printed_name": "Narcotics drugs listed in Narcotic Drugs & Psychotropic Substances Act, 1985",
   "usual_spelling": null,
   "other_names": [
-   "NDPS narcotic drugs"
+   "NDPS narcotic drugs",
+   "Narcotic drugs",
+   "Narcotics"
   ],
   "kind": "group",
   "in_force_from": "2006-03-16",
@@ -7676,7 +7786,9 @@
   "serial": 347,
   "printed_name": "Natamycin",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Pimaricin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -7720,7 +7832,9 @@
   "serial": 349,
   "printed_name": "N-butyl-2-cyanoacrylate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Enbucrilate"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8008,7 +8122,9 @@
   "serial": 362,
   "printed_name": "Norethisterone enanthate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Norethindrone"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8052,7 +8168,9 @@
   "serial": 364,
   "printed_name": "Octylonium bromide",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Otilonium bromide"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8184,7 +8302,9 @@
   "serial": 370,
   "printed_name": "Orthoclone sterile",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Muromonab-CD3"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8237,7 +8357,7 @@
   "omitted_by_id": null,
   "added_by": "G.S.R. 160(E) of 16/03/2006",
   "added_by_id": null,
-  "note": null,
+  "note": "Name not settled by us: \"Oxazolidine\" names a chemical class, not one medicine.",
   "source": {
    "document": "CDSCO copy of the Drugs Rules 1945, amended to 31/12/2016",
    "page": 405,
@@ -8272,7 +8392,9 @@
   "serial": 374,
   "printed_name": "Oxethazaine hydrochloride",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Oxetacaine"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8479,7 +8601,7 @@
   "omitted_by_id": null,
   "added_by": "G.S.R. 160(E) of 16/03/2006",
   "added_by_id": null,
-  "note": null,
+  "note": "Name not settled by us: \"Ozothine\": no usual international name settled.",
   "source": {
    "document": "CDSCO copy of the Drugs Rules 1945, amended to 31/12/2016",
    "page": 405,
@@ -8558,7 +8680,11 @@
   "serial": 387,
   "printed_name": "Para-amino benzene sulphonamide, its salts & derivatives",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Sulfanilamide",
+   "Sulfa drugs",
+   "Sulfonamides"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8580,7 +8706,9 @@
   "serial": 388,
   "printed_name": "Parp-amino salicylic acid, its salts, its derivatives",
   "usual_spelling": "Para-amino salicylic acid, its salts, its derivatives",
-  "other_names": [],
+  "other_names": [
+   "Para-aminosalicylic acid"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8646,7 +8774,9 @@
   "serial": 391,
   "printed_name": "D-penicilamine",
   "usual_spelling": "D-penicillamine",
-  "other_names": [],
+  "other_names": [
+   "Penicillamine"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8690,7 +8820,9 @@
   "serial": 393,
   "printed_name": "Pentoxifylline",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Oxpentifylline"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8711,7 +8843,7 @@
   "schedule": "H",
   "serial": 394,
   "printed_name": "Pepleomycin",
-  "usual_spelling": null,
+  "usual_spelling": "Peplomycin",
   "other_names": [],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -8780,7 +8912,10 @@
   "serial": 397,
   "printed_name": "Phenothiazine, derivatives of and salts of its derivatives",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Phenothiazines",
+   "Phenothiazine derivatives"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8933,8 +9068,10 @@
   "schedule": "H",
   "serial": 404,
   "printed_name": "Pituitory gland, active principles of, not otherwise specified in this schedule and their salts",
-  "usual_spelling": null,
-  "other_names": [],
+  "usual_spelling": "Pituitary gland, active principles of, not otherwise specified in this schedule and their salts",
+  "other_names": [
+   "Pituitary hormones"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -8956,7 +9093,9 @@
   "serial": 405,
   "printed_name": "Polidocanol",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Lauromacrogol 400"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -9044,7 +9183,9 @@
   "serial": 409,
   "printed_name": "Prednimustine iothalamates",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Prednimustine"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -9053,7 +9194,7 @@
   "omitted_by_id": null,
   "added_by": "G.S.R. 160(E) of 16/03/2006",
   "added_by_id": null,
-  "note": null,
+  "note": "Name not settled by us: \"Prednimustine iothalamates\": Prednimustine is found; what \"iothalamates\" means here is not settled.",
   "source": {
    "document": "CDSCO copy of the Drugs Rules 1945, amended to 31/12/2016",
    "page": 405,
@@ -9264,7 +9405,9 @@
   "serial": 419,
   "printed_name": "Pyrvinium",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Viprynium"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -9462,7 +9605,9 @@
   "serial": 428,
   "printed_name": "Rauwolfia, alkaloids of, their salts, derivatives of the alkaloids or rauwolfia",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Rauwolfia alkaloids"
+  ],
   "kind": "group",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -9748,7 +9893,9 @@
   "serial": 441,
   "printed_name": "Rosoxacin",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Acrosoxacin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -9841,7 +9988,8 @@
   "printed_name": "Salmon calcitonin",
   "usual_spelling": null,
   "other_names": [
-   "Calcitonin"
+   "Calcitonin",
+   "Salcatonin"
   ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -9939,7 +10087,7 @@
   "omitted_by_id": null,
   "added_by": "G.S.R. 160(E) of 16/03/2006",
   "added_by_id": null,
-  "note": null,
+  "note": "Name not settled by us: \"Septopal beads & chains\" is a product name; its ingredient is not stated in the Rules.",
   "source": {
    "document": "CDSCO copy of the Drugs Rules 1945, amended to 31/12/2016",
    "page": 406,
@@ -9952,7 +10100,9 @@
   "serial": 450,
   "printed_name": "Serratiopeptidase",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Serrapeptase"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -10062,7 +10212,9 @@
   "serial": 455,
   "printed_name": "Sirolimus",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Rapamycin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -10115,7 +10267,7 @@
   "omitted_by_id": null,
   "added_by": "G.S.R. 160(E) of 16/03/2006",
   "added_by_id": null,
-  "note": null,
+  "note": "Name not settled by us: \"S-neominophagen\" is a product name; its ingredients are not stated in the Rules.",
   "source": {
    "document": "CDSCO copy of the Drugs Rules 1945, amended to 31/12/2016",
    "page": 406,
@@ -10150,7 +10302,11 @@
   "serial": 459,
   "printed_name": "Sodium cromoglycate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Cromolyn sodium",
+   "Cromoglicic acid",
+   "Sodium cromoglicate"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -10172,7 +10328,9 @@
   "serial": 460,
   "printed_name": "Sodium hyaluronate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Hyaluronic acid"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -10194,7 +10352,11 @@
   "serial": 461,
   "printed_name": "Sodium valproate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Valproic acid",
+   "Divalproex sodium",
+   "Valproate semisodium"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -10216,7 +10378,11 @@
   "serial": 462,
   "printed_name": "Sodium and maglumine iothalamates",
   "usual_spelling": "Sodium and meglumine iothalamates",
-  "other_names": [],
+  "other_names": [
+   "Iotalamic acid",
+   "Iothalamic acid",
+   "Iothalamate"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -10447,7 +10613,7 @@
   "omitted_by_id": null,
   "added_by": "G.S.R. 160(E) of 16/03/2006",
   "added_by_id": null,
-  "note": null,
+  "note": "Name not settled by us: \"Sulphamethoxine\" could be Sulfadimethoxine or another sulfonamide.",
   "source": {
    "document": "CDSCO copy of the Drugs Rules 1945, amended to 31/12/2016",
    "page": 406,
@@ -10701,7 +10867,7 @@
   "schedule": "H",
   "serial": 484,
   "printed_name": "Temozolamide",
-  "usual_spelling": null,
+  "usual_spelling": "Temozolomide",
   "other_names": [],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -10900,7 +11066,9 @@
   "serial": 493,
   "printed_name": "Thiacetazone",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Thioacetazone"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -10975,7 +11143,7 @@
   "omitted_by_id": null,
   "added_by": "G.S.R. 160(E) of 16/03/2006",
   "added_by_id": null,
-  "note": null,
+  "note": "Name not settled by us: \"Thymogene\": no usual international name settled.",
   "source": {
    "document": "CDSCO copy of the Drugs Rules 1945, amended to 31/12/2016",
    "page": 406,
@@ -10988,7 +11156,9 @@
   "serial": 497,
   "printed_name": "Thymosin-alpha1",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Thymalfasin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -11296,7 +11466,9 @@
   "serial": 511,
   "printed_name": "Tretinoin",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Retinoic acid"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -11317,7 +11489,7 @@
   "schedule": "H",
   "serial": 512,
   "printed_name": "Trifluperazine",
-  "usual_spelling": null,
+  "usual_spelling": "Trifluoperazine",
   "other_names": [],
   "kind": "substance",
   "in_force_from": "2006-03-16",
@@ -11428,7 +11600,10 @@
   "serial": 517,
   "printed_name": "Tripotassium dicitrate bismuthate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Tripotassium dicitratobismuthate",
+   "Bismuth subcitrate"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -11516,7 +11691,10 @@
   "serial": 521,
   "printed_name": "Vasopressin",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Antidiuretic hormone",
+   "Argipressin"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -11736,7 +11914,9 @@
   "serial": 531,
   "printed_name": "Zidovudine hydrochloride",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Azidothymidine"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -11780,7 +11960,9 @@
   "serial": 533,
   "printed_name": "Zoledronic acid",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Zoledronate"
+  ],
   "kind": "substance",
   "in_force_from": "2006-03-16",
   "in_force_from_note": "Date of G.S.R. 160(E), which replaced the whole of Schedule H. The drug may have been listed earlier.",
@@ -12461,7 +12643,7 @@
   "schedule": "H1",
   "serial": 28,
   "printed_name": "Feropenem",
-  "usual_spelling": null,
+  "usual_spelling": "Faropenem",
   "other_names": [],
   "kind": "substance",
   "in_force_from": "2014-03-01",
@@ -12773,7 +12955,9 @@
   "printed_name": "Sodium Para-aminosalicylate",
   "usual_spelling": null,
   "other_names": [
-   "Para-aminosalicylate sodium"
+   "Para-aminosalicylate sodium",
+   "Para-aminosalicylic acid",
+   "Aminosalicylic acid"
   ],
   "kind": "substance",
   "in_force_from": "2014-03-01",
@@ -12818,7 +13002,9 @@
   "serial": 44,
   "printed_name": "Thiacetazone",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Thioacetazone"
+  ],
   "kind": "substance",
   "in_force_from": "2014-03-01",
   "in_force_from_note": "G.S.R. 588(E) says \"after six months of their publication\"; 1 March 2014 is our reading.",
@@ -12884,7 +13070,9 @@
   "serial": null,
   "printed_name": "Amobarbital",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Amylobarbitone"
+  ],
   "kind": "substance",
   "in_force_from": "1982-06-22",
   "in_force_from_note": "Date of G.S.R. 462(E), which inserted Schedule X.",
@@ -12928,7 +13116,9 @@
   "serial": null,
   "printed_name": "Pentobarbital",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Pentobarbitone"
+  ],
   "kind": "substance",
   "in_force_from": "1982-06-22",
   "in_force_from_note": "Date of G.S.R. 462(E), which inserted Schedule X.",
@@ -13005,7 +13195,7 @@
   "omitted_by_id": null,
   "added_by": "G.S.R. 462(E) of 22/06/1982",
   "added_by_id": null,
-  "note": null,
+  "note": "Combinations that the Licensing Authority exempts from Schedule X are covered by Schedule H (Schedule H, Note 1).",
   "source": {
    "document": "CDSCO copy of the Drugs Rules 1945, amended to 31/12/2016",
    "page": 583,
@@ -13040,7 +13230,9 @@
   "serial": null,
   "printed_name": "Barbital",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Barbitone"
+  ],
   "kind": "substance",
   "in_force_from": "1982-06-22",
   "in_force_from_note": "Date of G.S.R. 462(E), which inserted Schedule X.",
@@ -13063,7 +13255,8 @@
   "printed_name": "Methamphetamine",
   "usual_spelling": null,
   "other_names": [
-   "Metamfetamine"
+   "Metamfetamine",
+   "Methylamphetamine"
   ],
   "kind": "substance",
   "in_force_from": "1982-06-22",
@@ -13108,7 +13301,9 @@
   "serial": null,
   "printed_name": "Cyclobarbital",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Cyclobarbitone"
+  ],
   "kind": "substance",
   "in_force_from": "1982-06-22",
   "in_force_from_note": "Date of G.S.R. 462(E), which inserted Schedule X.",
@@ -13175,7 +13370,8 @@
   "printed_name": "Dexamphetamine",
   "usual_spelling": null,
   "other_names": [
-   "Dexamfetamine"
+   "Dexamfetamine",
+   "Dextroamphetamine"
   ],
   "kind": "substance",
   "in_force_from": "1982-06-22",
@@ -13220,7 +13416,9 @@
   "serial": null,
   "printed_name": "Secobarbital",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Quinalbarbitone"
+  ],
   "kind": "substance",
   "in_force_from": "1982-06-22",
   "in_force_from_note": "Date of G.S.R. 462(E), which inserted Schedule X.",
@@ -13264,7 +13462,10 @@
   "serial": null,
   "printed_name": "Methylphenobarbital",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Methylphenobarbitone",
+   "Mephobarbital"
+  ],
   "kind": "substance",
   "in_force_from": "1982-06-22",
   "in_force_from_note": "Date of G.S.R. 462(E), which inserted Schedule X.",
@@ -13330,7 +13531,9 @@
   "serial": 539,
   "printed_name": "Beclomethasone",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Beclometasone"
+  ],
   "kind": "substance",
   "in_force_from": "2018-03-23",
   "in_force_from_note": "Prescription and label rules were voluntary for these 14 entries until 31 March 2019, by G.S.R. 153(E).",
@@ -13396,7 +13599,9 @@
   "serial": 542,
   "printed_name": "Desoximetasone",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Desoxymethasone"
+  ],
   "kind": "substance",
   "in_force_from": "2018-03-23",
   "in_force_from_note": "Prescription and label rules were voluntary for these 14 entries until 31 March 2019, by G.S.R. 153(E).",
@@ -13506,7 +13711,9 @@
   "serial": 547,
   "printed_name": "Halobetasol propionate",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Ulobetasol"
+  ],
   "kind": "substance",
   "in_force_from": "2018-03-23",
   "in_force_from_note": "Prescription and label rules were voluntary for these 14 entries until 31 March 2019, by G.S.R. 153(E).",
@@ -13559,7 +13766,7 @@
   "omitted_by_id": null,
   "added_by": "G.S.R. 277(E)",
   "added_by_id": "gsr-277e-2018",
-  "note": null,
+  "note": "Name not settled by us: \"Methylprednisone\" is what G.S.R. 277(E) prints. Methylprednisolone may be meant; we do not say so.",
   "source": {
    "document": "G.S.R. 277(E), 23/03/2018",
    "page": null,
@@ -13748,7 +13955,11 @@
   "serial": 52,
   "printed_name": "All oral formulations containing more than 12% alcohol v/v (Ethyl Alcohol) packed and sold in packings or bottles of more than 30 milliliters",
   "usual_spelling": null,
-  "other_names": [],
+  "other_names": [
+   "Ethanol",
+   "Ethyl alcohol",
+   "Alcohol"
+  ],
   "kind": "group",
   "in_force_from": "2027-01-10",
   "in_force_from_note": "The notification says after 6 months of publication. The Gazette issue is dated 9 July 2026; 10 January 2027 is our count.",

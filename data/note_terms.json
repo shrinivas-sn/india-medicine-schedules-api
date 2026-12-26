@@ -1,0 +1,76 @@
+[
+ {
+  "serial": null,
+  "usual_spelling": null,
+  "kind": "note",
+  "in_force_from_note": null,
+  "omitted_from": null,
+  "omitted_by": null,
+  "omitted_by_id": null,
+  "id": "h-note-4-hydroquinone",
+  "schedule": "H",
+  "printed_name": "Hydroquinone",
+  "other_names": [
+   "Topical hydroquinone",
+   "Hydroquinone cream"
+  ],
+  "in_force_from": "2019-04-01",
+  "added_by": "G.S.R. 186(E)",
+  "added_by_id": "gsr-186e-2019",
+  "source": {
+   "document": "G.S.R. 186(E), 06/03/2019",
+   "page": null,
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=NDE0NQ=="
+  },
+  "note": "Named in Note 4 of Schedule H, not in the list: salts, esters, derivatives and preparations containing Hydroquinone for topical or external use are covered."
+ },
+ {
+  "serial": null,
+  "usual_spelling": null,
+  "kind": "note",
+  "in_force_from_note": null,
+  "omitted_from": null,
+  "omitted_by": null,
+  "omitted_by_id": null,
+  "id": "h-note-4-steroids",
+  "schedule": "H",
+  "printed_name": "Steroids for topical or external use",
+  "other_names": [
+   "Steroids",
+   "Steroid",
+   "Topical steroids",
+   "Steroid creams"
+  ],
+  "in_force_from": "2018-11-01",
+  "added_by": "G.S.R. 408(E)",
+  "added_by_id": "gsr-408e-2018",
+  "source": {
+   "document": "G.S.R. 408(E), 26/04/2018",
+   "page": null,
+   "url": "https://cdsco.gov.in/opencms/opencms/system/modules/CDSCO.WEB/elements/download_file_division.jsp?num_id=OTE4"
+  },
+  "note": "Named in Note 4 of Schedule H, not in the list: salts, esters, derivatives and preparations containing steroids for topical or external use are covered."
+ },
+ {
+  "serial": null,
+  "usual_spelling": null,
+  "kind": "note",
+  "in_force_from_note": "Date of G.S.R. 462(E), which inserted Schedule X. The note may be later.",
+  "omitted_from": null,
+  "omitted_by": null,
+  "omitted_by_id": null,
+  "id": "x-note-1",
+  "schedule": "X",
+  "printed_name": "Any stereoisomeric form or salt of a Schedule X substance, and preparations containing it",
+  "other_names": [],
+  "in_force_from": "1982-06-22",
+  "added_by": "Schedule X, Note 1",
+  "added_by_id": null,
+  "source": {
+   "document": "CDSCO copy of the Drugs Rules 1945, amended to 31/12/2016",
+   "page": 583,
+   "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/acts_rules/2016DrugsandCosmeticsAct1940Rules1945.pdf"
+  },
+  "note": "From Note 1 of Schedule X."
+ }
+]
