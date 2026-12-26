@@ -53,9 +53,9 @@ export default function PlaygroundPage({ origin }) {
   return (
     <div className="wrap section">
       <h1>Playground</h1>
-      <p className="measure">Build a request, send it to this API and read the answer.</p>
+      <p>Build a request, send it to this API and read the answer.</p>
 
-      <form className="form-grid" onSubmit={(e) => { e.preventDefault(); send(path); }}>
+      <form className="form-row" onSubmit={(e) => { e.preventDefault(); send(path); }}>
         <CustomSelect id="pg-kind" label="Request" value={form.kind} onChange={set('kind')} options={KINDS} />
         {needsText && (
           <label className="field" htmlFor="pg-text">
@@ -74,9 +74,9 @@ export default function PlaygroundPage({ origin }) {
       <CodeSnippet label="Request" text={`curl "${origin}${path}"`} />
 
       <h2>Examples</h2>
-      <div className="preset-list">
+      <div className="action-row">
         {PRESETS.map(([label, target]) => (
-          <button key={target} type="button" className="button button--secondary" disabled={loading} onClick={() => send(target)}>{label}</button>
+          <button key={target} type="button" className="text-button" disabled={loading} onClick={() => send(target)}>{label}</button>
         ))}
       </div>
 

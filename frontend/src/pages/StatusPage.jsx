@@ -7,7 +7,7 @@ export default function StatusPage() {
   const { meta, changes } = snapshot;
   return (
     <div className="wrap section">
-      <div className="measure">
+      <div>
         <h1>Status and sources</h1>
         <p>{`Sources last checked on ${longDate(meta.checked_on)}.`}</p>
         <p>{meta.completeness}</p>
@@ -15,7 +15,7 @@ export default function StatusPage() {
       </div>
 
       <h2>Notifications used</h2>
-      <div className="table-scroll" role="region" aria-label="Gazette notifications" tabIndex={0}>
+      <div className="table-scroll table-scroll--wide" role="region" aria-label="Gazette notifications" tabIndex={0}>
         <table className="data-table">
           <thead>
             <tr>
@@ -44,7 +44,7 @@ export default function StatusPage() {
         </table>
       </div>
 
-      <div className="measure">
+      <div>
         <h2>Not provided</h2>
         <ul className="plain">
           {identity.project.notProvided.map((item) => <li key={item}>{item}</li>)}

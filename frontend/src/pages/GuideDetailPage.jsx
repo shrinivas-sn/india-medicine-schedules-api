@@ -10,19 +10,19 @@ export default function GuideDetailPage({ origin }) {
   if (!guide) return <NotFoundPage />;
 
   return (
-    <article className="wrap section measure">
-      <p><Link to="/guides">All guides</Link></p>
+    <article className="wrap section">
+      <p className="small"><Link to="/guides">All guides</Link></p>
       <h1>{guide.title}</h1>
-      <p className="lede">{guide.summary}</p>
+      <p>{guide.summary}</p>
       {guide.sections.map((s) => (
-        <section key={s.heading} className="guide-section">
+        <section key={s.heading} className="block">
           <h2>{s.heading}</h2>
           {s.list && <ul className="plain">{s.list.map((item) => <li key={item}>{item}</li>)}</ul>}
           {s.body.map((p) => <p key={p}>{p}</p>)}
           {s.code && <CodeSnippet label="Request" text={`curl "${origin}${s.code}"`} />}
         </section>
       ))}
-      <p className="muted">{`Updated ${longDate(guide.modified)}. Information only, not legal or medical advice.`}</p>
+      <p className="muted small">{`Updated ${longDate(guide.modified)}. Information only, not legal or medical advice.`}</p>
     </article>
   );
 }

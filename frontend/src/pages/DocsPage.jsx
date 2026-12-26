@@ -3,15 +3,8 @@ import { API_ENDPOINTS, ERROR_CODES } from '../content/apiReference';
 
 export default function DocsPage({ origin }) {
   return (
-    <div className="wrap section docs">
-      <nav className="docs__nav" aria-label="On this page">
-        <ul>
-          {API_ENDPOINTS.map((ep) => <li key={ep.id}><a href={`#${ep.id}`}>{ep.path.replace('/v1', '')}</a></li>)}
-          <li><a href="#dates">Dates and status</a></li>
-          <li><a href="#errors">Errors</a></li>
-        </ul>
-      </nav>
-      <div className="measure">
+    <div className="wrap section">
+      <div>
         <h1>API documentation</h1>
         <p>
           Base URL: <code>{origin}</code>. Send GET requests, no key needed. Limit: 100 requests in 15 minutes for one
@@ -21,14 +14,21 @@ export default function DocsPage({ origin }) {
           A good answer is <code>{'{ "success": true, "data": ..., "meta": { ... } }'}</code>. An error is{' '}
           <code>{'{ "success": false, "error": { "code": "...", "message": "..." } }'}</code>.
         </p>
+        <nav aria-label="On this page">
+          <ul className="page-nav">
+            {API_ENDPOINTS.map((ep) => <li key={ep.id}><a href={`#${ep.id}`}>{ep.path.replace('/v1', '')}</a></li>)}
+            <li><a href="#dates">Dates and status</a></li>
+            <li><a href="#errors">Errors</a></li>
+          </ul>
+        </nav>
 
         {API_ENDPOINTS.map((ep) => (
-          <section key={ep.id} id={ep.id} className="endpoint">
+          <section key={ep.id} id={ep.id} className="block">
             <h2><code>{`${ep.method} ${ep.path}`}</code></h2>
             <p>{ep.summary}</p>
             {ep.note && <p className="notice">{ep.note}</p>}
             {ep.params.length > 0 && (
-              <dl className="params">
+              <dl className="facts">
                 {ep.params.map((p) => (
                   <div key={p.name}>
                     <dt><code>{p.name}</code>{p.required ? ' required' : ''}</dt>
@@ -41,7 +41,7 @@ export default function DocsPage({ origin }) {
           </section>
         ))}
 
-        <section id="dates" className="endpoint">
+        <section id="dates" className="block">
           <h2>Dates and status</h2>
           <p>
             Status is worked out for the date in <code>meta.as_of</code>, in Indian time. Answers may be stored for up to a
@@ -54,7 +54,7 @@ export default function DocsPage({ origin }) {
           </p>
         </section>
 
-        <section id="errors" className="endpoint">
+        <section id="errors" className="block">
           <h2>Errors</h2>
           <div className="table-scroll" role="region" aria-label="Error codes" tabIndex={0}>
             <table className="data-table">

@@ -20,20 +20,20 @@ const html = `<!doctype html>
   <head>
     <meta charset="utf-8" />
     <style>
-      body { margin: 0; width: 1200px; height: 630px; box-sizing: border-box; padding: 60px 70px; background: #fff; color: #1c1b1a; font-family: Verdana, sans-serif; }
-      .box { height: 100%; box-sizing: border-box; border: 10px solid #b01020; padding: 44px 52px; display: flex; flex-direction: column; justify-content: space-between; }
-      .rx { font-size: 96px; font-weight: 700; color: #b01020; line-height: 1; }
-      h1 { font-size: 58px; line-height: 1.15; margin: 0 0 18px; }
-      p { font-size: 29px; line-height: 1.4; margin: 0; }
+      body { margin: 0; width: 1200px; height: 630px; box-sizing: border-box; padding: 64px; background: #0e6e7c; color: #fff; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; display: flex; flex-direction: column; justify-content: space-between; }
+      h1 { margin: 0 0 24px; font-size: 64px; font-weight: 600; line-height: 1.1; }
+      p { margin: 0 0 16px; max-width: 980px; font-size: 32px; line-height: 1.4; }
+      .footer { display: flex; justify-content: space-between; font-size: 24px; }
     </style>
   </head>
   <body>
-    <div class="box">
-      <div class="rx">Rx</div>
-      <div>
-        <h1>India Medicine Schedules API</h1>
-        <p>Is a medicine Schedule H, H1 or X? The answer, the selling rule and the Gazette source, as JSON.</p>
-      </div>
+    <div>
+      <h1>India Medicine Schedules API</h1>
+      <p>Is a medicine Schedule H, H1 or X? The answer, the selling rule and the Gazette source, as JSON.</p>
+    </div>
+    <div class="footer">
+      <span>GET /v1/medicines/alprazolam</span>
+      <span>india-medicine-schedules-api.vercel.app</span>
     </div>
   </body>
 </html>`;

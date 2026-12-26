@@ -29,19 +29,19 @@ export default function HomePage({ origin }) {
 
   return (
     <>
-      <section className="wrap lookup">
+      <section className="wrap section">
         <div>
           <h1>Is this medicine Schedule H, H1 or X?</h1>
-          <p className="lede">
+          <p>
             A free JSON API over India&rsquo;s prescription drug schedules, with the selling rule and the Gazette
             notification behind each answer.
           </p>
-          <form className="lookup__form" onSubmit={lookUp}>
-            <label htmlFor="medicine">Generic name</label>
-            <div>
+          <form className="form-row" onSubmit={lookUp}>
+            <label className="field field--search" htmlFor="medicine">
+              <span>Generic name</span>
               <input id="medicine" value={name} maxLength={100} autoComplete="off" onChange={(e) => setName(e.target.value)} />
-              <button type="submit" className="button" disabled={loading}>{loading ? 'Looking up' : 'Look up'}</button>
-            </div>
+            </label>
+            <button type="submit" className="button" disabled={loading}>{loading ? 'Looking up' : 'Look up'}</button>
           </form>
           <p className="muted">{`Sources last checked on ${longDate(meta.checked_on)}. The list is probably complete, not certified. Not legal or medical advice.`}</p>
         </div>
@@ -68,7 +68,7 @@ export default function HomePage({ origin }) {
 
       <section className="wrap section">
         <h2>What each schedule asks of the seller</h2>
-        <div className="table-scroll" role="region" aria-label="The three schedules" tabIndex={0}>
+        <div className="table-scroll table-scroll--wide" role="region" aria-label="The three schedules" tabIndex={0}>
           <table className="data-table">
             <thead>
               <tr>
@@ -97,16 +97,15 @@ export default function HomePage({ origin }) {
         <ul className="changes">
           {changes.slice(0, 4).map((c) => (
             <li key={c.id}>
-              <StatusBadge status={c.status} />
               <p>{c.summary}</p>
-              <p className="muted">{`${c.number}, ${longDate(c.date)}`}</p>
+              <p className="muted small"><StatusBadge status={c.status} />{`: ${c.number}, ${longDate(c.date)}`}</p>
             </li>
           ))}
         </ul>
         <p><Link to="/status">All notifications and sources</Link></p>
       </section>
 
-      <section className="wrap section measure">
+      <section className="wrap section">
         <h2>Use it in code</h2>
         <p>No key and no sign-up. Every answer allows requests from any website.</p>
         <CodeSnippet label="One medicine" text={`curl "${origin}/v1/medicines/alprazolam"`} />
