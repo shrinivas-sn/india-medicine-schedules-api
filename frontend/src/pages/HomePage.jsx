@@ -51,7 +51,7 @@ export default function HomePage({ origin }) {
           ) : (
             <div className="notice" role="status">
               <p>{answer.error.message}</p>
-              {answer.error.closest_names?.length > 0 && <p>{`Close names: ${answer.error.closest_names.join(', ')}`}</p>}
+              {answer.error.closest_names?.length > 0 && <p>{`Different medicines, similar spelling: ${answer.error.closest_names.join(', ')}`}</p>}
               {answer.error.related_order && <p>{`${answer.error.related_order.number}: ${answer.error.related_order.says}`}</p>}
               {answer.error.group_entries?.length > 0 && (
                 <details>
