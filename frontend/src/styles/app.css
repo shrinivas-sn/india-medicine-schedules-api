@@ -299,3 +299,5 @@ code { font-family: var(--mono); font-size: 0.9em; }
 .changes li { margin-bottom: 0.75rem; }
 .changes p { margin: 0; }
 @media (min-width: 44rem) { .field--search { flex-basis: 20rem; } }
+
+.related-apis { box-sizing: border-box; width: 100%; max-width: 1008px; margin-inline: auto; padding: 1rem 1rem 1.5rem; }
